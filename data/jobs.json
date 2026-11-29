@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-11-28T11:42:18+00:00",
+ "generated_at": "2026-11-29T11:54:19+00:00",
  "counts": {
   "boards": 181,
   "boards_ok": 180,
   "boards_failed": 1,
   "jobs": 1174,
-  "new_today": 5,
+  "new_today": 0,
   "dropped_experience": 1099,
   "broad_boards": 385,
   "broad_boards_ok": 386,
   "jobs_curated": 1070,
   "jobs_broad": 100,
   "jobs_hn": 4,
-  "broad_dropped_pay": 237
+  "broad_dropped_pay": 238
  },
  "broad_log": [
   "HN: 9 salaried NYC/remote posts, 0 new boards",
@@ -424,10 +424,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 63,
+   "total": 61,
    "matched": 4,
    "dropped": {
-    "title_role": 53,
+    "title_role": 51,
     "experience": 5,
     "title_junior": 1
    }
@@ -471,10 +471,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 266,
+   "total": 262,
    "matched": 1,
    "dropped": {
-    "title_role": 202,
+    "title_role": 198,
     "experience": 8,
     "title_senior": 49,
     "location": 2,
@@ -777,10 +777,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 888,
+   "total": 889,
    "matched": 0,
    "dropped": {
-    "title_role": 522,
+    "title_role": 523,
     "location": 8,
     "title_offtrack": 17,
     "title_junior": 12,
@@ -907,12 +907,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 369,
+   "total": 376,
    "matched": 2,
    "dropped": {
     "title_role": 191,
     "location": 7,
-    "title_senior": 168,
+    "title_senior": 175,
     "experience": 1
    }
   },
@@ -1253,11 +1253,11 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 83,
+   "total": 82,
    "matched": 1,
    "dropped": {
     "title_senior": 34,
-    "title_role": 46,
+    "title_role": 45,
     "title_offtrack": 2
    }
   },
@@ -1502,7 +1502,7 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 465,
+   "total": 460,
    "matched": 1,
    "dropped": {
     "experience": 4
@@ -1672,7 +1672,7 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 1691,
+   "total": 1690,
    "matched": 5,
    "dropped": {
     "location": 11,
@@ -1813,7 +1813,7 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 409,
+   "total": 408,
    "matched": 1,
    "dropped": {
     "experience": 2
@@ -1890,11 +1890,11 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 165,
+   "total": 164,
    "matched": 5,
    "dropped": {
     "title_offtrack": 4,
-    "title_role": 96,
+    "title_role": 95,
     "title_senior": 51,
     "location": 1,
     "title_junior": 8
@@ -2203,10 +2203,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 99,
+   "total": 100,
    "matched": 4,
    "dropped": {
-    "title_role": 86,
+    "title_role": 87,
     "title_offtrack": 4,
     "experience": 4,
     "title_senior": 1
@@ -2246,15 +2246,15 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 296,
+   "total": 317,
    "matched": 1,
    "dropped": {
-    "title_role": 206,
-    "title_offtrack": 13,
+    "title_role": 222,
+    "title_offtrack": 16,
     "title_junior": 9,
     "location": 3,
     "experience": 6,
-    "title_senior": 58
+    "title_senior": 60
    }
   },
   {
@@ -2591,10 +2591,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 24,
+   "total": 23,
    "matched": 0,
    "dropped": {
-    "title_role": 12,
+    "title_role": 11,
     "title_offtrack": 3,
     "title_senior": 8,
     "experience": 1
@@ -2607,12 +2607,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 298,
+   "total": 296,
    "matched": 1,
    "dropped": {
-    "title_role": 226,
+    "title_role": 225,
     "title_offtrack": 5,
-    "title_senior": 65,
+    "title_senior": 64,
     "location": 1
    }
   },
@@ -2788,10 +2788,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 100,
+   "total": 99,
    "matched": 0,
    "dropped": {
-    "title_role": 69,
+    "title_role": 68,
     "location": 14,
     "experience": 2,
     "title_offtrack": 7,
@@ -2882,10 +2882,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 63,
+   "total": 62,
    "matched": 0,
    "dropped": {
-    "title_role": 45,
+    "title_role": 44,
     "location": 1,
     "title_senior": 17
    }
@@ -35454,10 +35454,10 @@
   },
   {
    "company": "Netflix",
-   "title": "Software Engineer in Test 5 - Discovery & Viewing Experiences",
-   "req_min": 8,
+   "title": "Software Engineer 6 - Ads Account Foundations",
+   "req_min": 4,
    "pref_max": null,
-   "url": "https://explore.jobs.netflix.net/careers/job/790319386313"
+   "url": "https://explore.jobs.netflix.net/careers/job/790315922662"
   },
   {
    "company": "Netflix",
@@ -35468,17 +35468,17 @@
   },
   {
    "company": "Netflix",
-   "title": "Software Engineer 6 - Ads Account Foundations",
-   "req_min": 4,
-   "pref_max": null,
-   "url": "https://explore.jobs.netflix.net/careers/job/790315922662"
-  },
-  {
-   "company": "Netflix",
    "title": "Software Engineer 5 – Agent Platform, AI Platform",
    "req_min": 8,
    "pref_max": null,
    "url": "https://explore.jobs.netflix.net/careers/job/790316292023"
+  },
+  {
+   "company": "Netflix",
+   "title": "Software Engineer in Test 5 - Discovery & Viewing Experiences",
+   "req_min": 8,
+   "pref_max": null,
+   "url": "https://explore.jobs.netflix.net/careers/job/790319386313"
   },
   {
    "company": "Netflix",
