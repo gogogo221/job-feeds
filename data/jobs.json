@@ -1,40 +1,31 @@
 {
- "generated_at": "2026-12-03T02:11:48+00:00",
+ "generated_at": "2026-12-04T04:13:49+00:00",
  "counts": {
-  "boards": 181,
+  "boards": 179,
   "boards_ok": 172,
-  "boards_failed": 9,
-  "jobs": 1104,
-  "new_today": 24,
-  "dropped_experience": 1005,
+  "boards_failed": 7,
+  "jobs": 1072,
+  "new_today": 11,
+  "dropped_experience": 992,
   "broad_boards": 403,
-  "broad_boards_ok": 402,
-  "jobs_curated": 997,
-  "jobs_broad": 104,
+  "broad_boards_ok": 401,
+  "jobs_curated": 964,
+  "jobs_broad": 105,
   "jobs_hn": 3,
   "broad_dropped_pay": 247
  },
  "broad_log": [
-  "HN: 6 salaried NYC/remote posts, 4 new boards",
-  "YC: 6 new boards (743 NYC/remote YC companies)"
+  "HN: 6 salaried NYC/remote posts, 1 new boards",
+  "YC: 0 new boards (743 NYC/remote YC companies)"
  ],
- "new_boards": [
-  "Brighterway",
-  "Diode Computers, Inc.",
-  "Eloquent AI",
-  "Grafanalabs",
-  "Pasito",
-  "Revion",
-  "Rho",
-  "Sweetspot",
-  "Workwhile"
- ],
+ "new_boards": [],
  "not_covered": [
   "Arrowstreet",
   "Augment Code",
   "Bilt",
   "Canva",
   "Confluent",
+  "Cursor (Anysphere)",
   "D. E. Shaw",
   "Dagster Labs",
   "Dataminr",
@@ -50,8 +41,10 @@
   "LinkedIn",
   "Meta",
   "Metronome",
+  "Microsoft",
   "Millennium",
   "Nscale",
+  "OpenEvidence",
   "Oracle",
   "Qdrant",
   "Retool",
@@ -65,17 +58,6 @@
   "dbt Labs"
  ],
  "boards": [
-  {
-   "company": "Adobe",
-   "ats": "workday",
-   "token": "adobe",
-   "discovered": false,
-   "status": "failed",
-   "error": "HTTP 429",
-   "total": 0,
-   "matched": 0,
-   "dropped": {}
-  },
   {
    "company": "Browserbase",
    "ats": "ashby",
@@ -110,20 +92,9 @@
    "dropped": {}
   },
   {
-   "company": "Cursor (Anysphere)",
-   "ats": "ashby",
-   "token": "cursor",
-   "discovered": true,
-   "status": "failed",
-   "error": "HTTP 404",
-   "total": 0,
-   "matched": 0,
-   "dropped": {}
-  },
-  {
-   "company": "Nvidia",
-   "ats": "workday",
-   "token": "nvidia",
+   "company": "Microsoft",
+   "ats": "microsoft",
+   "token": "",
    "discovered": false,
    "status": "failed",
    "error": "HTTP 429",
@@ -132,9 +103,9 @@
    "dropped": {}
   },
   {
-   "company": "Palo Alto Networks",
+   "company": "Salesforce",
    "ats": "workday",
-   "token": "paloaltonetworks",
+   "token": "salesforce",
    "discovered": false,
    "status": "failed",
    "error": "HTTP 429",
@@ -171,15 +142,15 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 87,
+   "total": 84,
    "matched": 3,
    "dropped": {
-    "title_role": 65,
+    "title_role": 63,
     "experience": 1,
     "title_senior": 9,
     "title_nonus_title": 1,
     "title_offtrack": 3,
-    "location": 5
+    "location": 4
    }
   },
   {
@@ -206,13 +177,26 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 117,
+   "total": 115,
    "matched": 1,
    "dropped": {
-    "title_role": 68,
+    "title_role": 67,
     "title_junior": 4,
-    "title_senior": 36,
+    "title_senior": 35,
     "title_offtrack": 7,
+    "location": 1
+   }
+  },
+  {
+   "company": "Adobe",
+   "ats": "workday",
+   "token": "adobe",
+   "discovered": false,
+   "status": "ok",
+   "error": "",
+   "total": 107,
+   "matched": 3,
+   "dropped": {
     "location": 1
    }
   },
@@ -223,13 +207,13 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 218,
+   "total": 214,
    "matched": 11,
    "dropped": {
-    "title_role": 84,
+    "title_role": 81,
     "title_junior": 4,
     "location": 9,
-    "title_senior": 99,
+    "title_senior": 98,
     "experience": 9,
     "title_offtrack": 2
    }
@@ -241,14 +225,13 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 188,
+   "total": 189,
    "matched": 1,
    "dropped": {
     "title_role": 138,
-    "title_senior": 44,
+    "title_senior": 46,
     "location": 3,
-    "experience": 1,
-    "title_junior": 1
+    "experience": 1
    }
   },
   {
@@ -258,10 +241,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 12,
+   "total": 11,
    "matched": 0,
    "dropped": {
-    "title_senior": 5,
+    "title_senior": 4,
     "title_role": 7
    }
   },
@@ -272,10 +255,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 7,
+   "total": 9,
    "matched": 0,
    "dropped": {
-    "title_role": 7
+    "title_role": 9
    }
   },
   {
@@ -285,10 +268,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 513,
+   "total": 514,
    "matched": 1,
    "dropped": {
-    "title_role": 389,
+    "title_role": 390,
     "title_senior": 110,
     "location": 9,
     "experience": 3,
@@ -319,11 +302,11 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 33,
+   "total": 32,
    "matched": 0,
    "dropped": {
     "title_role": 17,
-    "title_senior": 14,
+    "title_senior": 13,
     "title_offtrack": 2
    }
   },
@@ -334,14 +317,14 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 2630,
-   "matched": 134,
+   "total": 2599,
+   "matched": 129,
    "dropped": {
-    "title_junior": 60,
-    "title_role": 972,
-    "experience": 228,
-    "title_offtrack": 270,
-    "title_senior": 952,
+    "title_junior": 55,
+    "title_role": 957,
+    "experience": 230,
+    "title_offtrack": 269,
+    "title_senior": 945,
     "location": 14
    }
   },
@@ -352,10 +335,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 13,
+   "total": 14,
    "matched": 0,
    "dropped": {
-    "title_role": 9,
+    "title_role": 10,
     "title_offtrack": 2,
     "title_senior": 1,
     "experience": 1
@@ -368,14 +351,14 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 643,
-   "matched": 32,
+   "total": 648,
+   "matched": 31,
    "dropped": {
-    "title_role": 401,
+    "title_role": 410,
     "title_offtrack": 26,
     "location": 13,
-    "experience": 31,
-    "title_senior": 138,
+    "experience": 29,
+    "title_senior": 137,
     "title_nonus_title": 2
    }
   },
@@ -403,8 +386,8 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 35,
-   "matched": 2,
+   "total": 36,
+   "matched": 3,
    "dropped": {
     "experience": 1
    }
@@ -416,15 +399,15 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 328,
+   "total": 325,
    "matched": 37,
    "dropped": {
-    "title_role": 108,
+    "title_role": 107,
     "experience": 44,
     "title_senior": 59,
     "location": 26,
     "title_offtrack": 41,
-    "title_junior": 13
+    "title_junior": 11
    }
   },
   {
@@ -434,11 +417,11 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 15,
+   "total": 12,
    "matched": 0,
    "dropped": {
-    "title_role": 12,
-    "title_senior": 3
+    "title_role": 10,
+    "title_senior": 2
    }
   },
   {
@@ -448,11 +431,11 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 23,
+   "total": 22,
    "matched": 0,
    "dropped": {
     "title_offtrack": 2,
-    "title_role": 14,
+    "title_role": 13,
     "title_senior": 7
    }
   },
@@ -463,11 +446,11 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 28,
+   "total": 29,
    "matched": 0,
    "dropped": {
     "title_role": 21,
-    "title_senior": 7
+    "title_senior": 8
    }
   },
   {
@@ -507,10 +490,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 56,
+   "total": 59,
    "matched": 4,
    "dropped": {
-    "title_role": 46,
+    "title_role": 49,
     "experience": 5,
     "title_junior": 1
    }
@@ -537,13 +520,13 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 179,
+   "total": 180,
    "matched": 1,
    "dropped": {
-    "title_role": 141,
-    "title_senior": 29,
-    "experience": 5,
-    "title_offtrack": 2,
+    "title_role": 143,
+    "title_senior": 28,
+    "title_offtrack": 3,
+    "experience": 4,
     "location": 1
    }
   },
@@ -554,10 +537,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 274,
+   "total": 267,
    "matched": 1,
    "dropped": {
-    "title_role": 209,
+    "title_role": 202,
     "experience": 6,
     "title_senior": 52,
     "location": 2,
@@ -621,10 +604,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 104,
+   "total": 105,
    "matched": 0,
    "dropped": {
-    "title_role": 61,
+    "title_role": 62,
     "title_offtrack": 19,
     "title_senior": 23,
     "experience": 1
@@ -637,10 +620,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 64,
+   "total": 63,
    "matched": 3,
    "dropped": {
-    "title_role": 47,
+    "title_role": 46,
     "title_senior": 3,
     "title_offtrack": 8,
     "experience": 3
@@ -653,12 +636,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 30,
+   "total": 29,
    "matched": 2,
    "dropped": {
     "title_role": 16,
     "title_offtrack": 1,
-    "title_senior": 10,
+    "title_senior": 9,
     "experience": 1
    }
   },
@@ -669,10 +652,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 213,
+   "total": 214,
    "matched": 4,
    "dropped": {
-    "title_role": 87,
+    "title_role": 88,
     "title_senior": 93,
     "experience": 2,
     "title_offtrack": 11,
@@ -687,14 +670,14 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 552,
-   "matched": 21,
+   "total": 538,
+   "matched": 22,
    "dropped": {
-    "title_role": 299,
+    "title_role": 287,
     "experience": 18,
-    "title_offtrack": 31,
-    "title_senior": 159,
-    "location": 21,
+    "title_offtrack": 30,
+    "title_senior": 158,
+    "location": 20,
     "title_junior": 3
    }
   },
@@ -720,11 +703,11 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 120,
-   "matched": 7,
+   "total": 124,
+   "matched": 8,
    "dropped": {
-    "title_role": 82,
-    "title_offtrack": 25,
+    "title_role": 84,
+    "title_offtrack": 26,
     "experience": 3,
     "title_senior": 1,
     "title_nonus_title": 1,
@@ -738,14 +721,14 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 118,
-   "matched": 16,
+   "total": 113,
+   "matched": 17,
    "dropped": {
-    "title_senior": 13,
-    "title_role": 72,
+    "title_role": 71,
     "title_offtrack": 9,
     "location": 4,
-    "experience": 4
+    "experience": 3,
+    "title_senior": 9
    }
   },
   {
@@ -769,12 +752,12 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 328,
+   "total": 329,
    "matched": 7,
    "dropped": {
     "title_role": 190,
     "experience": 9,
-    "title_senior": 116,
+    "title_senior": 117,
     "title_offtrack": 6
    }
   },
@@ -785,12 +768,12 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 72,
+   "total": 75,
    "matched": 0,
    "dropped": {
-    "title_role": 33,
+    "title_role": 35,
     "title_offtrack": 17,
-    "title_senior": 22
+    "title_senior": 23
    }
   },
   {
@@ -800,13 +783,13 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 148,
+   "total": 149,
    "matched": 16,
    "dropped": {
     "location": 23,
     "title_role": 58,
     "title_junior": 3,
-    "experience": 8,
+    "experience": 9,
     "title_offtrack": 5,
     "title_senior": 35
    }
@@ -818,14 +801,14 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 879,
+   "total": 856,
    "matched": 0,
    "dropped": {
-    "title_role": 514,
+    "title_role": 506,
     "location": 7,
-    "title_offtrack": 17,
-    "title_junior": 12,
-    "title_senior": 327,
+    "title_offtrack": 18,
+    "title_junior": 13,
+    "title_senior": 310,
     "experience": 2
    }
   },
@@ -836,13 +819,13 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 388,
+   "total": 387,
    "matched": 0,
    "dropped": {
     "location": 2,
-    "title_role": 298,
+    "title_role": 295,
     "title_offtrack": 24,
-    "title_senior": 62,
+    "title_senior": 64,
     "title_junior": 2
    }
   },
@@ -884,10 +867,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 31,
+   "total": 32,
    "matched": 1,
    "dropped": {
-    "title_role": 16,
+    "title_role": 17,
     "title_senior": 13,
     "title_offtrack": 1
    }
@@ -899,13 +882,13 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 393,
+   "total": 399,
    "matched": 17,
    "dropped": {
-    "title_role": 297,
+    "title_role": 304,
     "title_offtrack": 19,
     "title_junior": 5,
-    "title_senior": 46,
+    "title_senior": 45,
     "experience": 9
    }
   },
@@ -916,12 +899,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 55,
+   "total": 58,
    "matched": 0,
    "dropped": {
-    "title_role": 41,
+    "title_role": 43,
     "title_junior": 1,
-    "title_senior": 12,
+    "title_senior": 13,
     "title_offtrack": 1
    }
   },
@@ -932,13 +915,13 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 18,
+   "total": 19,
    "matched": 4,
    "dropped": {
     "location": 4,
     "title_role": 5,
     "title_offtrack": 2,
-    "experience": 3
+    "experience": 4
    }
   },
   {
@@ -948,13 +931,13 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 366,
+   "total": 367,
    "matched": 2,
    "dropped": {
-    "title_role": 176,
+    "title_role": 173,
     "location": 7,
-    "title_senior": 179,
-    "experience": 2
+    "title_senior": 184,
+    "experience": 1
    }
   },
   {
@@ -964,12 +947,12 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 99,
+   "total": 96,
    "matched": 5,
    "dropped": {
-    "title_offtrack": 13,
+    "title_offtrack": 12,
     "experience": 2,
-    "title_role": 72,
+    "title_role": 70,
     "location": 7
    }
   },
@@ -980,12 +963,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 70,
+   "total": 72,
    "matched": 3,
    "dropped": {
     "experience": 5,
-    "title_offtrack": 11,
-    "title_role": 49,
+    "title_offtrack": 10,
+    "title_role": 52,
     "title_senior": 2
    }
   },
@@ -999,10 +982,10 @@
    "total": 72,
    "matched": 0,
    "dropped": {
-    "title_role": 53,
+    "title_role": 52,
+    "title_offtrack": 2,
     "location": 2,
-    "title_senior": 16,
-    "title_offtrack": 1
+    "title_senior": 16
    }
   },
   {
@@ -1012,12 +995,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 50,
+   "total": 52,
    "matched": 2,
    "dropped": {
     "experience": 5,
     "title_senior": 7,
-    "title_role": 33,
+    "title_role": 35,
     "location": 1,
     "title_offtrack": 2
    }
@@ -1029,10 +1012,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 137,
+   "total": 135,
    "matched": 2,
    "dropped": {
-    "title_role": 102,
+    "title_role": 100,
     "experience": 11,
     "title_junior": 6,
     "title_offtrack": 4,
@@ -1052,9 +1035,9 @@
    "dropped": {
     "title_role": 55,
     "experience": 17,
-    "title_junior": 7,
+    "title_junior": 6,
     "title_offtrack": 11,
-    "title_senior": 4
+    "title_senior": 5
    }
   },
   {
@@ -1096,11 +1079,11 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 180,
+   "total": 187,
    "matched": 1,
    "dropped": {
-    "title_role": 113,
-    "title_senior": 63,
+    "title_role": 117,
+    "title_senior": 66,
     "location": 3
    }
   },
@@ -1143,7 +1126,7 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 147,
+   "total": 150,
    "matched": 13,
    "dropped": {
     "experience": 4
@@ -1156,10 +1139,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 144,
+   "total": 143,
    "matched": 0,
    "dropped": {
-    "title_role": 51,
+    "title_role": 50,
     "title_offtrack": 2,
     "title_senior": 91
    }
@@ -1171,10 +1154,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 82,
+   "total": 83,
    "matched": 0,
    "dropped": {
-    "title_role": 48,
+    "title_role": 49,
     "experience": 3,
     "title_offtrack": 2,
     "title_senior": 28,
@@ -1203,14 +1186,13 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 378,
-   "matched": 11,
+   "total": 370,
+   "matched": 5,
    "dropped": {
-    "title_role": 233,
-    "title_senior": 84,
+    "title_role": 228,
+    "title_senior": 87,
     "title_offtrack": 40,
-    "experience": 1,
-    "location": 3,
+    "experience": 4,
     "title_junior": 6
    }
   },
@@ -1221,10 +1203,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 9,
+   "total": 8,
    "matched": 2,
    "dropped": {
-    "title_role": 5,
+    "title_role": 4,
     "title_junior": 1,
     "title_offtrack": 1
    }
@@ -1236,10 +1218,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 82,
+   "total": 81,
    "matched": 2,
    "dropped": {
-    "title_role": 65,
+    "title_role": 64,
     "title_senior": 15
    }
   },
@@ -1250,12 +1232,12 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 23,
+   "total": 22,
    "matched": 0,
    "dropped": {
-    "experience": 5,
     "title_role": 14,
-    "title_offtrack": 4
+    "title_offtrack": 4,
+    "experience": 4
    }
   },
   {
@@ -1293,10 +1275,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 77,
+   "total": 76,
    "matched": 0,
    "dropped": {
-    "title_senior": 35,
+    "title_senior": 34,
     "title_role": 39,
     "title_offtrack": 3
    }
@@ -1341,10 +1323,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 146,
-   "matched": 9,
+   "total": 143,
+   "matched": 8,
    "dropped": {
-    "title_role": 91,
+    "title_role": 89,
     "location": 29,
     "experience": 7,
     "title_junior": 6,
@@ -1371,12 +1353,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 95,
+   "total": 101,
    "matched": 2,
    "dropped": {
-    "title_role": 66,
-    "title_senior": 26,
-    "title_offtrack": 1
+    "title_role": 70,
+    "title_senior": 27,
+    "title_offtrack": 2
    }
   },
   {
@@ -1386,10 +1368,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 23,
+   "total": 19,
    "matched": 0,
    "dropped": {
-    "title_role": 19,
+    "title_role": 15,
     "title_senior": 4
    }
   },
@@ -1400,7 +1382,7 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 220,
+   "total": 221,
    "matched": 15,
    "dropped": {
     "title_role": 36,
@@ -1434,11 +1416,11 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 42,
+   "total": 41,
    "matched": 1,
    "dropped": {
     "experience": 5,
-    "title_role": 31,
+    "title_role": 30,
     "title_offtrack": 4,
     "title_senior": 1
    }
@@ -1450,12 +1432,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 103,
+   "total": 105,
    "matched": 4,
    "dropped": {
     "title_senior": 40,
     "title_offtrack": 2,
-    "title_role": 55,
+    "title_role": 57,
     "experience": 1,
     "title_nonus_title": 1
    }
@@ -1512,10 +1494,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 103,
+   "total": 102,
    "matched": 18,
    "dropped": {
-    "title_role": 63,
+    "title_role": 62,
     "title_senior": 9,
     "experience": 8,
     "title_offtrack": 2,
@@ -1529,24 +1511,11 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 68,
+   "total": 69,
    "matched": 2,
    "dropped": {
     "title_role": 51,
-    "title_senior": 15
-   }
-  },
-  {
-   "company": "Microsoft",
-   "ats": "microsoft",
-   "token": "",
-   "discovered": false,
-   "status": "ok",
-   "error": "",
-   "total": 497,
-   "matched": 1,
-   "dropped": {
-    "experience": 3
+    "title_senior": 16
    }
   },
   {
@@ -1556,10 +1525,11 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 3,
+   "total": 4,
    "matched": 0,
    "dropped": {
-    "title_role": 3
+    "title_role": 3,
+    "title_senior": 1
    }
   },
   {
@@ -1569,12 +1539,12 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 274,
+   "total": 278,
    "matched": 4,
    "dropped": {
-    "title_role": 184,
-    "title_senior": 22,
-    "title_offtrack": 10,
+    "title_role": 185,
+    "title_senior": 23,
+    "title_offtrack": 12,
     "location": 41,
     "title_nonus_title": 6,
     "title_junior": 2,
@@ -1588,11 +1558,11 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 53,
+   "total": 54,
    "matched": 8,
    "dropped": {
     "experience": 4,
-    "title_offtrack": 9,
+    "title_offtrack": 10,
     "title_role": 25,
     "location": 1,
     "title_senior": 4,
@@ -1619,12 +1589,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 426,
+   "total": 428,
    "matched": 1,
    "dropped": {
     "title_role": 289,
     "title_junior": 5,
-    "location": 13,
+    "location": 15,
     "title_senior": 97,
     "title_offtrack": 13,
     "experience": 8
@@ -1651,13 +1621,13 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 236,
+   "total": 242,
    "matched": 1,
    "dropped": {
-    "title_role": 206,
+    "title_role": 210,
     "location": 3,
     "experience": 2,
-    "title_senior": 23,
+    "title_senior": 25,
     "title_offtrack": 1
    }
   },
@@ -1668,10 +1638,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 9,
+   "total": 8,
    "matched": 0,
    "dropped": {
-    "title_role": 7,
+    "title_role": 6,
     "title_senior": 2
    }
   },
@@ -1682,10 +1652,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 116,
-   "matched": 37,
+   "total": 117,
+   "matched": 26,
    "dropped": {
-    "experience": 22
+    "experience": 17
    }
   },
   {
@@ -1695,15 +1665,28 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 178,
+   "total": 177,
    "matched": 5,
    "dropped": {
-    "title_role": 146,
-    "experience": 7,
+    "title_role": 144,
+    "experience": 8,
     "title_offtrack": 9,
     "title_senior": 4,
     "title_junior": 6,
     "location": 1
+   }
+  },
+  {
+   "company": "Nvidia",
+   "ats": "workday",
+   "token": "nvidia",
+   "discovered": false,
+   "status": "ok",
+   "error": "",
+   "total": 1705,
+   "matched": 0,
+   "dropped": {
+    "location": 2
    }
   },
   {
@@ -1729,12 +1712,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 32,
+   "total": 31,
    "matched": 0,
    "dropped": {
     "experience": 2,
     "title_senior": 6,
-    "title_role": 19,
+    "title_role": 18,
     "title_offtrack": 5
    }
   },
@@ -1745,27 +1728,16 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 871,
-   "matched": 124,
+   "total": 885,
+   "matched": 125,
    "dropped": {
-    "title_role": 473,
-    "experience": 70,
-    "title_senior": 57,
-    "title_offtrack": 113,
+    "title_role": 484,
+    "experience": 69,
+    "title_senior": 59,
+    "title_offtrack": 114,
     "title_nonus_title": 4,
     "location": 30
    }
-  },
-  {
-   "company": "OpenEvidence",
-   "ats": "ashby",
-   "token": "openevidence",
-   "discovered": true,
-   "status": "ok",
-   "error": "",
-   "total": 0,
-   "matched": 0,
-   "dropped": {}
   },
   {
    "company": "Optiver",
@@ -1832,18 +1804,29 @@
    }
   },
   {
+   "company": "Palo Alto Networks",
+   "ats": "workday",
+   "token": "paloaltonetworks",
+   "discovered": false,
+   "status": "ok",
+   "error": "",
+   "total": 393,
+   "matched": 0,
+   "dropped": {}
+  },
+  {
    "company": "Perplexity",
    "ats": "ashby",
    "token": "perplexity",
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 144,
+   "total": 143,
    "matched": 13,
    "dropped": {
-    "title_role": 73,
+    "title_role": 71,
     "title_senior": 7,
-    "experience": 22,
+    "experience": 23,
     "location": 15,
     "title_junior": 5,
     "title_offtrack": 9
@@ -1902,14 +1885,14 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 152,
+   "total": 149,
    "matched": 5,
    "dropped": {
-    "title_role": 88,
-    "title_senior": 51,
+    "title_role": 90,
+    "title_senior": 47,
     "location": 1,
     "title_offtrack": 2,
-    "title_junior": 5
+    "title_junior": 4
    }
   },
   {
@@ -1919,11 +1902,11 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 141,
+   "total": 145,
    "matched": 9,
    "dropped": {
-    "title_role": 92,
-    "title_senior": 29,
+    "title_role": 95,
+    "title_senior": 30,
     "title_offtrack": 9,
     "experience": 2
    }
@@ -1949,7 +1932,7 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 203,
+   "total": 204,
    "matched": 7,
    "dropped": {
     "title_role": 127,
@@ -1957,7 +1940,7 @@
     "location": 31,
     "experience": 20,
     "title_senior": 5,
-    "title_offtrack": 10
+    "title_offtrack": 11
    }
   },
   {
@@ -2069,12 +2052,12 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 175,
+   "total": 179,
    "matched": 14,
    "dropped": {
     "experience": 5,
     "title_offtrack": 12,
-    "title_role": 133,
+    "title_role": 137,
     "title_senior": 7,
     "title_junior": 4
    }
@@ -2086,12 +2069,12 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 157,
+   "total": 163,
    "matched": 3,
    "dropped": {
-    "title_role": 82,
-    "title_senior": 66,
-    "title_offtrack": 1,
+    "title_role": 84,
+    "title_senior": 69,
+    "title_offtrack": 2,
     "experience": 5
    }
   },
@@ -2102,10 +2085,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 38,
+   "total": 39,
    "matched": 4,
    "dropped": {
-    "experience": 9,
+    "experience": 10,
     "title_senior": 12,
     "title_role": 12,
     "title_offtrack": 1
@@ -2118,13 +2101,13 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 39,
+   "total": 38,
    "matched": 2,
    "dropped": {
     "title_senior": 14,
     "title_role": 17,
     "experience": 1,
-    "title_offtrack": 5
+    "title_offtrack": 4
    }
   },
   {
@@ -2134,11 +2117,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 9,
+   "total": 8,
    "matched": 1,
    "dropped": {
     "location": 4,
-    "title_role": 1,
     "experience": 3
    }
   },
@@ -2179,10 +2161,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 180,
+   "total": 179,
    "matched": 7,
    "dropped": {
-    "title_role": 115,
+    "title_role": 114,
     "title_offtrack": 5,
     "location": 4,
     "title_senior": 45,
@@ -2197,11 +2179,11 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 261,
-   "matched": 13,
+   "total": 258,
+   "matched": 12,
    "dropped": {
-    "title_role": 89,
-    "title_senior": 152,
+    "title_role": 88,
+    "title_senior": 151,
     "title_junior": 2,
     "title_nonus_title": 1,
     "title_offtrack": 2,
@@ -2215,10 +2197,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 106,
+   "total": 108,
    "matched": 4,
    "dropped": {
-    "title_role": 93,
+    "title_role": 95,
     "title_offtrack": 4,
     "experience": 4,
     "title_senior": 1
@@ -2238,33 +2220,19 @@
    }
   },
   {
-   "company": "Salesforce",
-   "ats": "workday",
-   "token": "salesforce",
-   "discovered": false,
-   "status": "ok",
-   "error": "",
-   "total": 565,
-   "matched": 6,
-   "dropped": {
-    "location": 3,
-    "experience": 5
-   }
-  },
-  {
    "company": "Samsara",
    "ats": "greenhouse",
    "token": "samsara",
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 297,
+   "total": 298,
    "matched": 0,
    "dropped": {
     "title_role": 212,
     "title_offtrack": 22,
     "location": 2,
-    "title_senior": 56,
+    "title_senior": 57,
     "title_junior": 2,
     "experience": 3
    }
@@ -2343,11 +2311,9 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 536,
-   "matched": 6,
-   "dropped": {
-    "experience": 3
-   }
+   "total": 0,
+   "matched": 0,
+   "dropped": {}
   },
   {
    "company": "Sierra",
@@ -2356,11 +2322,11 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 201,
-   "matched": 16,
+   "total": 200,
+   "matched": 15,
    "dropped": {
-    "title_offtrack": 23,
-    "title_role": 119,
+    "title_offtrack": 22,
+    "title_role": 120,
     "experience": 14,
     "location": 17,
     "title_senior": 6,
@@ -2391,14 +2357,14 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 388,
-   "matched": 10,
+   "total": 394,
+   "matched": 9,
    "dropped": {
-    "title_senior": 139,
-    "title_role": 190,
+    "title_senior": 142,
+    "title_role": 193,
     "location": 14,
     "title_junior": 7,
-    "title_offtrack": 26,
+    "title_offtrack": 27,
     "experience": 2
    }
   },
@@ -2409,11 +2375,11 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 58,
-   "matched": 0,
+   "total": 57,
+   "matched": 1,
    "dropped": {
-    "title_role": 45,
-    "title_senior": 13
+    "title_role": 44,
+    "title_senior": 12
    }
   },
   {
@@ -2423,12 +2389,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 23,
+   "total": 25,
    "matched": 0,
    "dropped": {
+    "title_role": 15,
     "title_offtrack": 6,
     "experience": 1,
-    "title_role": 13,
     "title_senior": 3
    }
   },
@@ -2439,13 +2405,13 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 103,
+   "total": 106,
    "matched": 2,
    "dropped": {
-    "title_role": 65,
-    "location": 7,
+    "title_role": 68,
+    "location": 6,
     "experience": 2,
-    "title_senior": 27
+    "title_senior": 28
    }
   },
   {
@@ -2473,12 +2439,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 18,
+   "total": 20,
    "matched": 0,
    "dropped": {
-    "title_role": 10,
+    "title_role": 11,
     "location": 1,
-    "title_senior": 7
+    "title_senior": 8
    }
   },
   {
@@ -2488,10 +2454,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 35,
+   "total": 36,
    "matched": 1,
    "dropped": {
-    "title_role": 17,
+    "title_role": 18,
     "location": 3,
     "experience": 1,
     "title_offtrack": 3,
@@ -2506,12 +2472,12 @@
    "status": "ok",
    "error": "",
    "total": 761,
-   "matched": 22,
+   "matched": 21,
    "dropped": {
-    "title_role": 585,
+    "title_role": 587,
     "experience": 18,
     "title_offtrack": 22,
-    "location": 38,
+    "location": 37,
     "title_senior": 54,
     "title_nonus_title": 1,
     "title_junior": 21
@@ -2524,11 +2490,11 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 51,
+   "total": 49,
    "matched": 1,
    "dropped": {
     "title_senior": 20,
-    "title_role": 26,
+    "title_role": 24,
     "title_offtrack": 2,
     "experience": 2
    }
@@ -2540,12 +2506,12 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 82,
+   "total": 83,
    "matched": 12,
    "dropped": {
-    "title_role": 31,
+    "title_role": 33,
     "title_offtrack": 14,
-    "experience": 18,
+    "experience": 17,
     "title_senior": 6,
     "location": 1
    }
@@ -2557,10 +2523,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 84,
+   "total": 86,
    "matched": 10,
    "dropped": {
-    "title_role": 57,
+    "title_role": 59,
     "title_offtrack": 12,
     "title_senior": 5
    }
@@ -2587,11 +2553,11 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 98,
+   "total": 95,
    "matched": 3,
    "dropped": {
-    "title_role": 59,
-    "title_senior": 35,
+    "title_role": 57,
+    "title_senior": 34,
     "experience": 1
    }
   },
@@ -2618,13 +2584,13 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 283,
+   "total": 292,
    "matched": 0,
    "dropped": {
-    "title_role": 212,
+    "title_role": 222,
     "title_offtrack": 6,
-    "title_senior": 63,
-    "location": 2
+    "title_senior": 61,
+    "location": 3
    }
   },
   {
@@ -2686,11 +2652,11 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 58,
+   "total": 56,
    "matched": 0,
    "dropped": {
     "title_role": 36,
-    "title_senior": 16,
+    "title_senior": 14,
     "title_offtrack": 5,
     "experience": 1
    }
@@ -2702,10 +2668,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 84,
+   "total": 82,
    "matched": 4,
    "dropped": {
-    "title_role": 53,
+    "title_role": 51,
     "title_offtrack": 4,
     "title_senior": 4,
     "experience": 19
@@ -2718,15 +2684,15 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 341,
+   "total": 340,
    "matched": 4,
    "dropped": {
-    "title_role": 204,
+    "title_role": 205,
     "title_offtrack": 40,
-    "title_senior": 78,
+    "title_senior": 75,
     "title_junior": 11,
     "location": 1,
-    "experience": 3
+    "experience": 4
    }
   },
   {
@@ -2799,14 +2765,14 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 94,
+   "total": 95,
    "matched": 0,
    "dropped": {
-    "title_role": 60,
+    "title_role": 62,
     "location": 14,
     "experience": 3,
     "title_offtrack": 7,
-    "title_senior": 10
+    "title_senior": 9
    }
   },
   {
@@ -2832,12 +2798,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 45,
+   "total": 46,
    "matched": 0,
    "dropped": {
+    "title_role": 31,
     "title_nonus_title": 4,
     "title_senior": 1,
-    "title_role": 30,
     "experience": 7,
     "title_offtrack": 3
    }
@@ -2863,10 +2829,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 112,
+   "total": 113,
    "matched": 0,
    "dropped": {
-    "title_role": 93,
+    "title_role": 94,
     "title_offtrack": 6,
     "title_senior": 11,
     "experience": 1,
@@ -2880,10 +2846,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 64,
+   "total": 65,
    "matched": 0,
    "dropped": {
-    "title_role": 45,
+    "title_role": 46,
     "location": 1,
     "title_senior": 18
    }
@@ -2895,18 +2861,301 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 376,
-   "matched": 1,
+   "total": 381,
+   "matched": 0,
    "dropped": {
-    "title_role": 185,
+    "title_role": 186,
     "location": 7,
     "title_offtrack": 12,
-    "title_senior": 170,
+    "title_senior": 175,
     "experience": 1
    }
   }
  ],
  "jobs": [
+  {
+   "company": "SoFi",
+   "title": "Software Engineer, Data Platform",
+   "url": "https://sofi.com/careers/job/8223788003?gh_jid=8223788003",
+   "ats": "greenhouse",
+   "source": "curated",
+   "tier": "us_other",
+   "locations": [
+    "Seattle, Washington",
+    "WA - Seattle"
+   ],
+   "remote": false,
+   "dept": "Data and AI Enablement",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "pay": "",
+   "yoe_min": 0,
+   "yoe_pref": null,
+   "yoe_text": [
+    "- Bachelor’s degree and 2 years of experience, or master’s degree and 0 years of experience, in software engineering, computer science, or a related field."
+   ],
+   "level_text": [
+    "You’ll work with experienced engineers and partners across Privacy, Legal, Compliance, Product, and Data Platform to operate reliable systems in a regulated financial-services envi",
+    "- Collaborate with senior engineers and contribute to projects through design, implementation, testing, and production support."
+   ],
+   "role_hits": [
+    "data platform"
+   ],
+   "lang_hits": [
+    "java",
+    "kotlin",
+    "python"
+   ]
+  },
+  {
+   "company": "OpenAI",
+   "title": "Software Engineer, Inference Services - Multicloud",
+   "url": "https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
+   "ats": "ashby",
+   "source": "curated",
+   "tier": "us_other",
+   "locations": [
+    "San Francisco"
+   ],
+   "remote": false,
+   "dept": "Scaling / Inference",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "pay": "$266K - $400K",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [
+    "inference"
+   ],
+   "lang_hits": []
+  },
+  {
+   "company": "OpenAI",
+   "title": "Research Engineer / Research Scientist, Life Sciences",
+   "url": "https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80",
+   "ats": "ashby",
+   "source": "curated",
+   "tier": "remote_us",
+   "locations": [
+    "San Francisco"
+   ],
+   "remote": true,
+   "dept": "Research / Life Sciences",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "pay": "$295K - $445K",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [],
+   "lang_hits": [
+    "python"
+   ]
+  },
+  {
+   "company": "Cohere",
+   "title": "Member of Technical Staff, Multimodal AI",
+   "url": "https://jobs.ashbyhq.com/cohere/443368a3-6276-4b90-9671-27fed40fd6d2",
+   "ats": "ashby",
+   "source": "curated",
+   "tier": "nyc",
+   "locations": [
+    "San Francisco",
+    "New York",
+    "San Francisco",
+    "Paris",
+    "Toronto",
+    "Montreal"
+   ],
+   "remote": true,
+   "dept": "Modeling / Pre-Training",
+   "posted": "2024-12-03",
+   "first_seen": "2026-12-04",
+   "pay": "CA$250K - CA$535K",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [],
+   "lang_hits": [
+    "python"
+   ]
+  },
+  {
+   "company": "Cognition",
+   "title": "Talent Engineer",
+   "url": "https://jobs.ashbyhq.com/cognition/0d4833fe-43b9-41db-9e4b-1e4b14c65d29",
+   "ats": "ashby",
+   "source": "curated",
+   "tier": "us_other",
+   "locations": [
+    "San Francisco"
+   ],
+   "remote": false,
+   "dept": "General & Administrative / Recruiting",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "pay": "",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [],
+   "lang_hits": []
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Zero Day Engineer",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8435199?gh_jid=8435199",
+   "ats": "greenhouse",
+   "source": "curated",
+   "tier": "nyc",
+   "locations": [
+    "Hybrid",
+    "Austin, TX, United States",
+    "Denver, Colorado, United States",
+    "New York, New York, United States",
+    "San Francisco, CA, United States"
+   ],
+   "remote": false,
+   "dept": "Engineering",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "pay": "$157k–$216k",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [],
+   "lang_hits": [
+    "c++",
+    "go",
+    "python",
+    "rust"
+   ]
+  },
+  {
+   "company": "Apple",
+   "title": "Software Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200697484-2459/software-engineer",
+   "ats": "apple",
+   "source": "curated",
+   "tier": "nyc",
+   "locations": [
+    "New York City, NY"
+   ],
+   "remote": false,
+   "dept": "Software and Services",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "pay": "$129k–$225k",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [
+    "Whether you're a seasoned engineer or someone eager to grow into this space, you'll be empowered to drive projects from idea to production, obsess over performance and scale, and c"
+   ],
+   "role_hits": [],
+   "lang_hits": [
+    "java"
+   ]
+  },
+  {
+   "company": "Anduril",
+   "title": "System Diagnostic Engineer",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300947007?gh_jid=5300947007",
+   "ats": "greenhouse",
+   "source": "curated",
+   "tier": "us_other",
+   "locations": [
+    "Waltham, Massachusetts, United States",
+    "Waltham, Massachusetts, United States"
+   ],
+   "remote": false,
+   "dept": "Tech Mission Systems Div Manufacturing : Imaging Production : Imaging - Manufacturing Engineering",
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "pay": "$147k–$196k",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [
+    "systems"
+   ],
+   "lang_hits": []
+  },
+  {
+   "company": "Adobe",
+   "title": "Software Engineer – Adobe Experience Platform",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Software-Engineer---Adobe-Experience-Platform_R160198-1",
+   "ats": "workday",
+   "source": "curated",
+   "tier": "us_other",
+   "locations": [
+    "San Jose"
+   ],
+   "remote": false,
+   "dept": "",
+   "posted": "",
+   "first_seen": "2026-12-04",
+   "pay": "",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [
+    "platform"
+   ],
+   "lang_hits": []
+  },
+  {
+   "company": "Adobe",
+   "title": "Software Development Engineer 4",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Software-Development-Engineer-4_R171262",
+   "ats": "workday",
+   "source": "curated",
+   "tier": "us_other",
+   "locations": [
+    "San Jose"
+   ],
+   "remote": false,
+   "dept": "",
+   "posted": "",
+   "first_seen": "2026-12-04",
+   "pay": "",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [],
+   "lang_hits": []
+  },
+  {
+   "company": "Adobe",
+   "title": "Software Developer Engineer 3/4",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Software-Developer-Engineer_R164352",
+   "ats": "workday",
+   "source": "curated",
+   "tier": "us_other",
+   "locations": [
+    "San Jose"
+   ],
+   "remote": false,
+   "dept": "",
+   "posted": "",
+   "first_seen": "2026-12-04",
+   "pay": "",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [],
+   "lang_hits": []
+  },
   {
    "company": "Workwhile",
    "title": "Software Engineer, Fullstack",
@@ -3047,52 +3296,6 @@
    ]
   },
   {
-   "company": "Salesforce",
-   "title": "Software Engineering SMTS",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR365940",
-   "ats": "workday",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "California - San Francisco"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "",
-   "first_seen": "2026-12-03",
-   "pay": "",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": []
-  },
-  {
-   "company": "Salesforce",
-   "title": "Software Engineering MTS- Public Cloud",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528",
-   "ats": "workday",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Washington - Bellevue"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "",
-   "first_seen": "2026-12-03",
-   "pay": "",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "cloud"
-   ],
-   "lang_hits": []
-  },
-  {
    "company": "Revion",
    "title": "Founding Engineer",
    "url": "https://jobs.ashbyhq.com/revion/c8caf99b-c916-4754-83d0-0aafb9de62e2",
@@ -3141,7 +3344,7 @@
   },
   {
    "company": "Provectus",
-   "title": "AI Engineer (Claude, AWS)",
+   "title": "AI Engineer",
    "url": "https://jobs.lever.co/provectus/d5260164-aae0-481c-9bff-03c4243ae944",
    "ats": "lever",
    "source": "broad",
@@ -3499,20 +3702,20 @@
   {
    "company": "Affirm",
    "title": "Software Engineer I, Fullstack (Disputes Platform)",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8196691003",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "remote_us",
    "locations": [
-    "Remote US",
+    "Remote Canada",
     "Remote Canada",
     "Remote US"
    ],
    "remote": false,
    "dept": "Financial Platforms - Engineering",
-   "posted": "2026-12-01",
+   "posted": "2026-11-20",
    "first_seen": "2026-12-03",
-   "pay": "$130k–$180k",
+   "pay": "$101k–$151k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -3528,20 +3731,20 @@
   {
    "company": "Affirm",
    "title": "Software Engineer I, Fullstack (Disputes Platform)",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8196691003",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "remote_us",
    "locations": [
-    "Remote Canada",
+    "Remote US",
     "Remote Canada",
     "Remote US"
    ],
    "remote": false,
    "dept": "Financial Platforms - Engineering",
-   "posted": "2026-11-20",
+   "posted": "2026-12-01",
    "first_seen": "2026-12-03",
-   "pay": "$101k–$151k",
+   "pay": "$130k–$180k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -3670,31 +3873,6 @@
   },
   {
    "company": "Netflix",
-   "title": "Software Engineer 4 - Ads Signals Conversion API",
-   "url": "https://explore.jobs.netflix.net/careers/job/790314368280",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "nyc",
-   "locations": [
-    "New York,New York,United States of America",
-    "Los Gatos,California,United States of America"
-   ],
-   "remote": false,
-   "dept": "Engineering",
-   "posted": "2026-02-20",
-   "first_seen": "2026-12-01",
-   "pay": "$250k–$413k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "api"
-   ],
-   "lang_hits": []
-  },
-  {
-   "company": "Netflix",
    "title": "Software Engineer 5 - Creative Studio",
    "url": "https://explore.jobs.netflix.net/careers/job/790319816797",
    "ats": "eightfold",
@@ -3723,6 +3901,31 @@
   },
   {
    "company": "Netflix",
+   "title": "Software Engineer 4 - Ads Signals Conversion API",
+   "url": "https://explore.jobs.netflix.net/careers/job/790314368280",
+   "ats": "eightfold",
+   "source": "curated",
+   "tier": "nyc",
+   "locations": [
+    "New York,New York,United States of America",
+    "Los Gatos,California,United States of America"
+   ],
+   "remote": false,
+   "dept": "Engineering",
+   "posted": "2026-02-20",
+   "first_seen": "2026-12-01",
+   "pay": "$250k–$413k",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [
+    "api"
+   ],
+   "lang_hits": []
+  },
+  {
+   "company": "Netflix",
    "title": "Software Engineer 5 - TV Test Infrastructure",
    "url": "https://explore.jobs.netflix.net/careers/job/790319836457",
    "ats": "eightfold",
@@ -3745,35 +3948,6 @@
    ],
    "lang_hits": [
     "typescript"
-   ]
-  },
-  {
-   "company": "Netflix",
-   "title": "AI Research Engineer 4 - AI for Member Systems (AIMS)",
-   "url": "https://explore.jobs.netflix.net/careers/job/790318706848",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Los Gatos,California,United States of America"
-   ],
-   "remote": false,
-   "dept": "Data & Insights",
-   "posted": "2026-09-29",
-   "first_seen": "2026-12-01",
-   "pay": "$310k–$625k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "systems"
-   ],
-   "lang_hits": [
-    "c++",
-    "java",
-    "python",
-    "scala"
    ]
   },
   {
@@ -4179,40 +4353,6 @@
   },
   {
    "company": "Anduril",
-   "title": "Site Reliability Engineer 2 - Production Engineering",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Costa Mesa, California, United States",
-    "Seattle, Washington, United States"
-   ],
-   "remote": false,
-   "dept": "Software : Software Platform : Production Engineering",
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-01",
-   "pay": "$147k–$185k",
-   "yoe_min": 2,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- 2-4 years of engineering experience, including 2+ years in SRE, production operations, or infrastructure engineering"
-   ],
-   "level_text": [],
-   "role_hits": [
-    "platform",
-    "production engineering",
-    "reliability"
-   ],
-   "lang_hits": [
-    "go",
-    "java",
-    "python",
-    "rust"
-   ]
-  },
-  {
-   "company": "Anduril",
    "title": "Systems Integration Engineer, Missiles",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308863007?gh_jid=5308863007",
    "ats": "greenhouse",
@@ -4289,36 +4429,6 @@
    "lang_hits": [
     "python",
     "typescript"
-   ]
-  },
-  {
-   "company": "Salesforce",
-   "title": "Machine Learning Engineer - MTS",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439",
-   "ats": "workday",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "California - San Francisco",
-    "California - Palo Alto",
-    "Washington - Bellevue"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-30",
-   "pay": "$117k–$176k",
-   "yoe_min": 2,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- You bring 2+ years of applied machine learning experience, strong Python, and hands-on Java or Scala."
-   ],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "java",
-    "python",
-    "scala"
    ]
   },
   {
@@ -4796,19 +4906,19 @@
   {
    "company": "Anduril",
    "title": "Systems Engineer, Space Imaging",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309779007?gh_jid=5309779007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Waltham, Massachusetts, United States",
-    "Waltham, Massachusetts, United States"
+    "Boulder, Colorado, United States",
+    "Boulder, Colorado, United States"
    ],
    "remote": false,
    "dept": "Mission Systems : Imaging Engineering : Imaging - System Engineering,Integration and Test",
    "posted": "2026-11-25",
    "first_seen": "2026-11-26",
-   "pay": "$146k–$194k",
+   "pay": "$126k–$167k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -4823,19 +4933,19 @@
   {
    "company": "Anduril",
    "title": "Systems Engineer, Space Imaging",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309779007?gh_jid=5309779007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Boulder, Colorado, United States",
-    "Boulder, Colorado, United States"
+    "Waltham, Massachusetts, United States",
+    "Waltham, Massachusetts, United States"
    ],
    "remote": false,
    "dept": "Mission Systems : Imaging Engineering : Imaging - System Engineering,Integration and Test",
    "posted": "2026-11-25",
    "first_seen": "2026-11-26",
-   "pay": "$126k–$167k",
+   "pay": "$146k–$194k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -5717,123 +5827,6 @@
    ]
   },
   {
-   "company": "Zscaler",
-   "title": "Software Development Engineer",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Santa Clara, California, USA",
-    "Santa Clara, California, USA"
-   ],
-   "remote": false,
-   "dept": "Zero Trust Exchange",
-   "posted": "2026-11-20",
-   "first_seen": "2026-11-21",
-   "pay": "$101k–$145k",
-   "yoe_min": 0,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- 0-2 years of professional software engineering experience building backend services, with proficiency in at least one of Java, Python, or Go"
-   ],
-   "level_text": [
-    "- Spot pain points and friction in the existing system (bugs, slow queries, flaky tests, manual toil) and propose or ship improvements; partner with senior engineers, Product, and "
-   ],
-   "role_hits": [
-    "exchange"
-   ],
-   "lang_hits": [
-    "go",
-    "java",
-    "python"
-   ]
-  },
-  {
-   "company": "ServiceNow",
-   "title": "Assoc Software Engineer",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162837679-assoc-software-engineer",
-   "ats": "smartrecruiters",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Santa Clara, CALIFORNIA, us"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "2026-11-21",
-   "first_seen": "2026-11-21",
-   "pay": "$121k–$136k",
-   "yoe_min": 1,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- 1 - 3 years of professional software engineering experience with deep expertise in JavaScript and substantial experience in Java or a similar OO language (C++, C#, Go)"
-   ],
-   "level_text": [
-    "- Demonstrated experience as a senior individual contributor responsible for code quality, and mentoring"
-   ],
-   "role_hits": [],
-   "lang_hits": [
-    "c++",
-    "go",
-    "java",
-    "typescript"
-   ]
-  },
-  {
-   "company": "Salesforce",
-   "title": "Software Engineering SMTS",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-SMTS_JR359080",
-   "ats": "workday",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Washington - Bellevue"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-21",
-   "pay": "$148k–$223k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "go"
-   ]
-  },
-  {
-   "company": "Salesforce",
-   "title": "Software Engineering MTS",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Software-Engineering-MTS_JR367056",
-   "ats": "workday",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Texas - Dallas"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-21",
-   "pay": "",
-   "yoe_min": 2,
-   "yoe_pref": 2,
-   "yoe_text": [
-    "- 3-5 years of experience in software development.",
-    "- 2+ years experience with cloud platforms (e.g., AWS, Google Cloud) and containerization technologies (e.g., Docker, Kubernetes).",
-    "- 2+ years experience with relational and non-relational databases (e.g., Postgres, Redis, Elasticsearch, Mongo)."
-   ],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "java",
-    "python"
-   ]
-  },
-  {
    "company": "Render",
    "title": "Software Engineer, Application Security (all levels)",
    "url": "https://jobs.ashbyhq.com/render/9c7e862a-c9fe-48a8-aaf8-26f8e25c66f5",
@@ -6118,12 +6111,12 @@
   {
    "company": "Affirm",
    "title": "Software Engineer I, Backend (Streaming Infra)",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "remote_us",
    "locations": [
-    "Remote US",
+    "Remote Canada",
     "Remote Canada",
     "Remote US"
    ],
@@ -6131,7 +6124,7 @@
    "dept": "Infrastructure Platform Eng",
    "posted": "2026-11-20",
    "first_seen": "2026-11-21",
-   "pay": "$130k–$180k",
+   "pay": "$101k–$151k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -6153,12 +6146,12 @@
   {
    "company": "Affirm",
    "title": "Software Engineer I, Backend (Streaming Infra)",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "remote_us",
    "locations": [
-    "Remote Canada",
+    "Remote US",
     "Remote Canada",
     "Remote US"
    ],
@@ -6166,7 +6159,7 @@
    "dept": "Infrastructure Platform Eng",
    "posted": "2026-11-20",
    "first_seen": "2026-11-21",
-   "pay": "$101k–$151k",
+   "pay": "$130k–$180k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -7785,7 +7778,7 @@
    "dept": "Platform & Infrastructure / Platform & Infrastructure",
    "posted": "2026-11-10",
    "first_seen": "2026-11-11",
-   "pay": "$170K - $265K",
+   "pay": "$195K - $310K",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -8292,7 +8285,7 @@
   },
   {
    "company": "Cohere",
-   "title": "Software Engineer, GPU Infrastructure",
+   "title": "Software Engineer, GPU Infrastructure ",
    "url": "https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4",
    "ats": "ashby",
    "source": "curated",
@@ -8383,32 +8376,6 @@
   {
    "company": "Tailscale",
    "title": "Security Software Engineer",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4733115005",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "remote_us",
-   "locations": [
-    "Remote (United States)",
-    "Canada",
-    "United States"
-   ],
-   "remote": false,
-   "dept": "Engineering",
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-06",
-   "pay": "$163k–$226k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "go"
-   ]
-  },
-  {
-   "company": "Tailscale",
-   "title": "Security Software Engineer",
    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4733116005",
    "ats": "greenhouse",
    "source": "curated",
@@ -8423,6 +8390,32 @@
    "posted": "2026-11-05",
    "first_seen": "2026-11-06",
    "pay": "$218k–$302k",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [],
+   "lang_hits": [
+    "go"
+   ]
+  },
+  {
+   "company": "Tailscale",
+   "title": "Security Software Engineer",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4733115005",
+   "ats": "greenhouse",
+   "source": "curated",
+   "tier": "remote_us",
+   "locations": [
+    "Remote (United States)",
+    "Canada",
+    "United States"
+   ],
+   "remote": false,
+   "dept": "Engineering",
+   "posted": "2026-11-05",
+   "first_seen": "2026-11-06",
+   "pay": "$163k–$226k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -9293,65 +9286,6 @@
    ]
   },
   {
-   "company": "ServiceNow",
-   "title": "Software Engineer, Agent Eval Platform",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000159509479-software-engineer-agent-eval-platform",
-   "ats": "smartrecruiters",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Mountain View, CALIFORNIA, us"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-04",
-   "pay": "$113k–$175k",
-   "yoe_min": 0,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- 0-2 years building production backend or infrastructure systems"
-   ],
-   "level_text": [],
-   "role_hits": [
-    "platform"
-   ],
-   "lang_hits": [
-    "go",
-    "python"
-   ]
-  },
-  {
-   "company": "Roblox",
-   "title": "Software Engineer, Engine Productivity",
-   "url": "https://careers.roblox.com/jobs/8325759?gh_jid=8325759",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "San Mateo, CA, United States",
-    "San Mateo, CA, United States"
-   ],
-   "remote": false,
-   "dept": "Early Career FT - Engineering",
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-04",
-   "pay": "$153k–$196k",
-   "yoe_min": 1,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- 1–3 years of experience building software systems (internships or industry experience)"
-   ],
-   "level_text": [
-    "- Partner with senior and staff engineers to strengthen C++ unit testing — a growing priority as AI-assisted development produces more code that must be verified quickly and reliab"
-   ],
-   "role_hits": [],
-   "lang_hits": [
-    "c++",
-    "python"
-   ]
-  },
-  {
    "company": "Render",
    "title": "Software Engineer, Cloud Infrastructure",
    "url": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
@@ -9461,30 +9395,6 @@
    "role_hits": [
     "platform"
    ],
-   "lang_hits": [
-    "typescript"
-   ]
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Development Engineer in Test 5, TV & Web Player - Developer Experience & Release Quality",
-   "url": "https://explore.jobs.netflix.net/careers/job/790319328210",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Los Gatos,California,United States of America"
-   ],
-   "remote": false,
-   "dept": "Engineering",
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-04",
-   "pay": "$266k–$442k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
    "lang_hits": [
     "typescript"
    ]
@@ -9728,30 +9638,6 @@
    "lang_hits": [
     "go"
    ]
-  },
-  {
-   "company": "Snowflake",
-   "title": "Information Systems Security Engineer ",
-   "url": "https://jobs.ashbyhq.com/snowflake/808d3b05-081d-4eb6-a5dc-74448c3429e9",
-   "ats": "ashby",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "US-VA-McLean"
-   ],
-   "remote": false,
-   "dept": "Engineering / Engineering",
-   "posted": "2026-11-03",
-   "first_seen": "2026-11-03",
-   "pay": "$208K - $299K",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "systems"
-   ],
-   "lang_hits": []
   },
   {
    "company": "Reddit",
@@ -10209,38 +10095,6 @@
   },
   {
    "company": "Anduril",
-   "title": "Machine Learning Tracking Engineer",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281225007?gh_jid=5281225007",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Broomfield, Colorado, United States",
-    "Waltham, Massachusetts, United States"
-   ],
-   "remote": false,
-   "dept": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "posted": "2026-11-01",
-   "first_seen": "2026-11-02",
-   "pay": "$165k–$219k",
-   "yoe_min": null,
-   "yoe_pref": 2,
-   "yoe_text": [
-    "[preferred] - Master's, PhD, or 2–3+ years of professional experience in machine learning, especially model deployment"
-   ],
-   "level_text": [],
-   "role_hits": [
-    "systems"
-   ],
-   "lang_hits": [
-    "c++",
-    "python",
-    "rust",
-    "typescript"
-   ]
-  },
-  {
-   "company": "Anduril",
    "title": "Software Engineer- Infrastructure ",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281224007?gh_jid=5281224007",
    "ats": "greenhouse",
@@ -10391,80 +10245,6 @@
    ]
   },
   {
-   "company": "Harvey",
-   "title": "Research Engineer / Scientist, Data & Evals",
-   "url": "https://jobs.ashbyhq.com/harvey/6c87b165-99ad-484e-b34b-1cf2ab0c92d5",
-   "ats": "ashby",
-   "source": "curated",
-   "tier": "remote_us",
-   "locations": [
-    "Remote"
-   ],
-   "remote": true,
-   "dept": "Research / Research",
-   "posted": "2026-11-02",
-   "first_seen": "2026-10-31",
-   "pay": "$230K - $450K",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "python"
-   ]
-  },
-  {
-   "company": "Harvey",
-   "title": "Research Engineer, Infrastructure",
-   "url": "https://jobs.ashbyhq.com/harvey/9b63e15d-2d43-4c4a-94be-75908e942ea7",
-   "ats": "ashby",
-   "source": "curated",
-   "tier": "remote_us",
-   "locations": [
-    "Remote"
-   ],
-   "remote": true,
-   "dept": "Research / Research",
-   "posted": "2026-11-02",
-   "first_seen": "2026-10-31",
-   "pay": "$230K - $450K",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "infrastructure"
-   ],
-   "lang_hits": [
-    "python"
-   ]
-  },
-  {
-   "company": "Harvey",
-   "title": "Research Engineer / Scientist, Reinforcement Learning",
-   "url": "https://jobs.ashbyhq.com/harvey/30df72cf-ee68-4194-864e-47745ca8b6e0",
-   "ats": "ashby",
-   "source": "curated",
-   "tier": "remote_us",
-   "locations": [
-    "Remote"
-   ],
-   "remote": true,
-   "dept": "Research / Research",
-   "posted": "2026-11-02",
-   "first_seen": "2026-10-31",
-   "pay": "$230K - $450K",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "python"
-   ]
-  },
-  {
    "company": "DRW",
    "title": "Trading Operations Engineer",
    "url": "https://job-boards.greenhouse.io/drweng/jobs/8066975",
@@ -10518,74 +10298,6 @@
    "level_text": [],
    "role_hits": [],
    "lang_hits": []
-  },
-  {
-   "company": "Anduril",
-   "title": "Site Reliability Engineer 2 - Production Engineering",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228337007?gh_jid=5228337007",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Seattle, Washington, United States",
-    "Seattle, Washington, United States"
-   ],
-   "remote": false,
-   "dept": "Software : Software Platform : Production Engineering",
-   "posted": "2026-09-03",
-   "first_seen": "2026-10-31",
-   "pay": "$147k–$185k",
-   "yoe_min": 2,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- 2-4 years of engineering experience, including 2+ years in SRE, production operations, or infrastructure engineering"
-   ],
-   "level_text": [],
-   "role_hits": [
-    "platform",
-    "production engineering",
-    "reliability"
-   ],
-   "lang_hits": [
-    "go",
-    "java",
-    "python",
-    "rust"
-   ]
-  },
-  {
-   "company": "Anduril",
-   "title": "Site Reliability Engineer 2 - Production Engineering",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5280959007?gh_jid=5280959007",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Costa Mesa, California, United States",
-    "Seattle, Washington, United States"
-   ],
-   "remote": false,
-   "dept": "Software : Software Platform : Production Engineering",
-   "posted": "2026-10-30",
-   "first_seen": "2026-10-31",
-   "pay": "$147k–$185k",
-   "yoe_min": 2,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- 2-4 years of engineering experience, including 2+ years in SRE, production operations, or infrastructure engineering"
-   ],
-   "level_text": [],
-   "role_hits": [
-    "platform",
-    "production engineering",
-    "reliability"
-   ],
-   "lang_hits": [
-    "go",
-    "java",
-    "python",
-    "rust"
-   ]
   },
   {
    "company": "Robinhood",
@@ -10697,30 +10409,6 @@
   {
    "company": "Harvey",
    "title": "Research Engineer / Scientist, Reinforcement Learning",
-   "url": "https://jobs.ashbyhq.com/harvey/db7a2623-bc3c-4db9-b1e3-500c2622d194",
-   "ats": "ashby",
-   "source": "curated",
-   "tier": "nyc",
-   "locations": [
-    "New York"
-   ],
-   "remote": true,
-   "dept": "Research / Research",
-   "posted": "2026-11-02",
-   "first_seen": "2026-10-30",
-   "pay": "$230K - $450K",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "python"
-   ]
-  },
-  {
-   "company": "Harvey",
-   "title": "Research Engineer / Scientist, Reinforcement Learning",
    "url": "https://jobs.ashbyhq.com/harvey/6ac97037-a307-4db9-a01f-22198262dbba",
    "ats": "ashby",
    "source": "curated",
@@ -10738,32 +10426,6 @@
    "yoe_text": [],
    "level_text": [],
    "role_hits": [],
-   "lang_hits": [
-    "python"
-   ]
-  },
-  {
-   "company": "Harvey",
-   "title": "Research Engineer, Infrastructure",
-   "url": "https://jobs.ashbyhq.com/harvey/7d5946ab-9b70-4c33-9e0f-cadbf0b892aa",
-   "ats": "ashby",
-   "source": "curated",
-   "tier": "nyc",
-   "locations": [
-    "New York"
-   ],
-   "remote": true,
-   "dept": "Research / Research",
-   "posted": "2026-11-02",
-   "first_seen": "2026-10-30",
-   "pay": "$230K - $450K",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "infrastructure"
-   ],
    "lang_hits": [
     "python"
    ]
@@ -10790,30 +10452,6 @@
    "role_hits": [
     "infrastructure"
    ],
-   "lang_hits": [
-    "python"
-   ]
-  },
-  {
-   "company": "Harvey",
-   "title": "Research Engineer / Scientist, Data & Evals",
-   "url": "https://jobs.ashbyhq.com/harvey/46912896-5a97-4955-ae27-1b110b3487ec",
-   "ats": "ashby",
-   "source": "curated",
-   "tier": "nyc",
-   "locations": [
-    "New York"
-   ],
-   "remote": true,
-   "dept": "Research / Research",
-   "posted": "2026-11-02",
-   "first_seen": "2026-10-30",
-   "pay": "$230K - $450K",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
    "lang_hits": [
     "python"
    ]
@@ -10942,33 +10580,6 @@
    ]
   },
   {
-   "company": "Netflix",
-   "title": "Software Engineer 6 - Feature Infrastructure",
-   "url": "https://explore.jobs.netflix.net/careers/job/790316845719",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "remote_us",
-   "locations": [
-    "Remote, United States"
-   ],
-   "remote": false,
-   "dept": "Data & Insights",
-   "posted": "2026-08-13",
-   "first_seen": "2026-10-29",
-   "pay": "",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "infrastructure"
-   ],
-   "lang_hits": [
-    "java",
-    "python"
-   ]
-  },
-  {
    "company": "DRW",
    "title": "Trading Systems Engineer - Global Options",
    "url": "https://job-boards.greenhouse.io/drweng/jobs/8325351",
@@ -11021,34 +10632,6 @@
     "c++",
     "java",
     "python"
-   ]
-  },
-  {
-   "company": "ServiceNow",
-   "title": "Software Engineer - Federal",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000158122789-software-engineer-federal",
-   "ats": "smartrecruiters",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Santa Clara, CALIFORNIA, us"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "2026-10-27",
-   "first_seen": "2026-10-28",
-   "pay": "$125k–$160k",
-   "yoe_min": 2,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- Bachelor's degree in Computer Science, Engineering, or a related field, with 3–5 years of professional software engineering experience, or a Master's degree in a related field with 2–3 years of prof"
-   ],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "java",
-    "python",
-    "typescript"
    ]
   },
   {
@@ -12390,33 +11973,6 @@
    ]
   },
   {
-   "company": "ServiceNow",
-   "title": "Software Engineer - Federal",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000156619374-software-engineer-federal",
-   "ats": "smartrecruiters",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Santa Clara, CALIFORNIA, us"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "2026-10-20",
-   "first_seen": "2026-10-21",
-   "pay": "$125k–$194k",
-   "yoe_min": 2,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- Bachelors (w/ 3-5 years of experience), or Masters (w/ 2-3 years of experience) degree in Computer Science, or related Field",
-    "- 2+ years of experience with Java or a similar OO language, Java Script / Type Script etc."
-   ],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "java"
-   ]
-  },
-  {
    "company": "Plaid",
    "title": "Software Engineer - Security Engineering",
    "url": "https://jobs.ashbyhq.com/plaid/f214bf6c-2008-4eab-8943-03f5d03088c2",
@@ -12738,7 +12294,7 @@
     "Washington, District of Columbia, United States"
    ],
    "remote": false,
-   "dept": "AFS : Discovery Engineering : Discovery Engineering",
+   "dept": "AFS : Discovery Engineering : Frontier AI",
    "posted": "2026-06-26",
    "first_seen": "2026-10-21",
    "pay": "$220k–$292k",
@@ -12772,34 +12328,6 @@
    "yoe_text": [],
    "level_text": [],
    "role_hits": [],
-   "lang_hits": []
-  },
-  {
-   "company": "Stripe",
-   "title": "Backend / API Engineer, Radar",
-   "url": "https://stripe.com/jobs/search?gh_jid=8301253",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "San Francisco, Seattle",
-    "US"
-   ],
-   "remote": false,
-   "dept": "8525 Radar - Eng",
-   "posted": "2026-10-19",
-   "first_seen": "2026-10-20",
-   "pay": "",
-   "yoe_min": 2,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- 2+ years of industry software engineering experience"
-   ],
-   "level_text": [],
-   "role_hits": [
-    "api",
-    "backend"
-   ],
    "lang_hits": []
   },
   {
@@ -12872,32 +12400,6 @@
     "backend"
    ],
    "lang_hits": []
-  },
-  {
-   "company": "Netflix",
-   "title": "AI Engineer 6 - AI Foundation & Tooling, Ads Platform",
-   "url": "https://explore.jobs.netflix.net/careers/job/790298014263",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Los Gatos,California,United States of America"
-   ],
-   "remote": false,
-   "dept": "Data & Insights",
-   "posted": "2024-07-23",
-   "first_seen": "2026-10-20",
-   "pay": "$466k–$750k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "platform"
-   ],
-   "lang_hits": [
-    "python"
-   ]
   },
   {
    "company": "ElevenLabs",
@@ -13120,7 +12622,7 @@
     "Europe or US"
    ],
    "remote": false,
-   "dept": "Engineering / Engineering",
+   "dept": "Engineering / Control Plane Engineering",
    "posted": "2026-10-19",
    "first_seen": "2026-10-19",
    "pay": "$142K - $250K",
@@ -15531,41 +15033,6 @@
    ]
   },
   {
-   "company": "Microsoft",
-   "title": "Software Engineer II, Foundry Agents - CoreAI",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556863227",
-   "ats": "microsoft",
-   "source": "curated",
-   "tier": "nyc",
-   "locations": [
-    "New York, NY, US",
-    "Redmond, WA, US",
-    "Mountain View, CA, US"
-   ],
-   "remote": false,
-   "dept": "Software Engineering",
-   "posted": "2026-08-06",
-   "first_seen": "2026-10-16",
-   "pay": "$102k–$202k",
-   "yoe_min": 2,
-   "yoe_pref": 1,
-   "yoe_text": [
-    "Bachelor's Degree in Computer Science or related technical field AND 2+ years technical engineering experience with coding in languages including, but not limited to, C, C++, C#, Java, JavaScript, or ",
-    "- Microsoft Cloud Background Check: This position will be required to pass the Microsoft Cloud background check upon hire/transfer and every two years thereafter.",
-    "[preferred] 1+ years of experience in backend service development (APIs, microservices, or distributed systems)"
-   ],
-   "level_text": [
-    "- Debug issues across services, models, and infrastructure with support from senior team members",
-    "Software Engineering IC3 - The typical base pay range for this role across the U.S. is USD $102,100 - $202,200 per year. There is a different range applicable to specific work loca"
-   ],
-   "role_hits": [],
-   "lang_hits": [
-    "c++",
-    "java",
-    "python"
-   ]
-  },
-  {
    "company": "Mercor",
    "title": "Member of Technical Staff, Deeptune Environments",
    "url": "https://jobs.ashbyhq.com/mercor/a24b4495-e8b8-475c-9946-7b7a35403bc2",
@@ -16446,6 +15913,33 @@
    "lang_hits": []
   },
   {
+   "company": "Fieldguide",
+   "title": "Software Engineer, Quality & Automation",
+   "url": "https://jobs.ashbyhq.com/fieldguide/a6d776ef-a66f-47b8-bcaf-ecdee5cf8651",
+   "ats": "ashby",
+   "source": "broad",
+   "tier": "remote_us",
+   "locations": [
+    "San Francisco, CA or Remote (USA)"
+   ],
+   "remote": true,
+   "dept": "Engineering, Product, and Design / Engineering",
+   "posted": "2026-12-03",
+   "first_seen": "2026-10-16",
+   "pay": "$130K - $240K",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [
+    "At the Senior level, you may:"
+   ],
+   "role_hits": [],
+   "lang_hits": [
+    "python",
+    "typescript"
+   ]
+  },
+  {
    "company": "DoorDash",
    "title": "Member of Technical Staff - Applied AI",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8105894",
@@ -16543,7 +16037,7 @@
    "dept": "Product & Technology / Engineering",
    "posted": "2025-11-08",
    "first_seen": "2026-10-16",
-   "pay": "$200K - $230K",
+   "pay": "$200K - $260K",
    "yoe_min": 2,
    "yoe_pref": null,
    "yoe_text": [
@@ -18398,28 +17892,6 @@
    "lang_hits": []
   },
   {
-   "company": "Salesforce",
-   "title": "Software Engineering LMTS - Data (Remote)",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS---Data--Remote-_JR363374",
-   "ats": "workday",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "California - San Francisco"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "2026-12-02",
-   "first_seen": "2026-10-12",
-   "pay": "$172k–$260k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": []
-  },
-  {
    "company": "Render",
    "title": "Software Engineer, Dev Velocity (all levels)",
    "url": "https://jobs.ashbyhq.com/render/a3f88090-5e37-43a7-b392-04b02056db6d",
@@ -19575,12 +19047,12 @@
   {
    "company": "Tailscale",
    "title": "Software Engineer, Networking (Dataplane)",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4732897005",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4732874005",
    "ats": "greenhouse",
    "source": "curated",
-   "tier": "remote_us",
+   "tier": "us_other",
    "locations": [
-    "Remote (United States)",
+    "Remote (Canada)",
     "Canada",
     "United States"
    ],
@@ -19588,7 +19060,7 @@
    "dept": "Engineering",
    "posted": "2026-09-10",
    "first_seen": "2026-10-09",
-   "pay": "$163k–$226k",
+   "pay": "$218k–$302k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -19605,12 +19077,12 @@
   {
    "company": "Tailscale",
    "title": "Software Engineer, Networking (Dataplane)",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4732874005",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4732897005",
    "ats": "greenhouse",
    "source": "curated",
-   "tier": "us_other",
+   "tier": "remote_us",
    "locations": [
-    "Remote (Canada)",
+    "Remote (United States)",
     "Canada",
     "United States"
    ],
@@ -19618,7 +19090,7 @@
    "dept": "Engineering",
    "posted": "2026-09-10",
    "first_seen": "2026-10-09",
-   "pay": "$218k–$302k",
+   "pay": "$163k–$226k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -20373,33 +19845,6 @@
   },
   {
    "company": "Sierra",
-   "title": "IT Infrastructure Engineer",
-   "url": "https://jobs.ashbyhq.com/Sierra/742020b7-5a2a-495d-8ac9-d74d31dc91c6",
-   "ats": "ashby",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "remote": false,
-   "dept": "IT / IT",
-   "posted": "2026-11-19",
-   "first_seen": "2026-10-09",
-   "pay": "$180K - $210K",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "infrastructure"
-   ],
-   "lang_hits": [
-    "go",
-    "python"
-   ]
-  },
-  {
-   "company": "Sierra",
    "title": "Software Engineer, Security",
    "url": "https://jobs.ashbyhq.com/Sierra/201c6046-acb5-4fd4-a685-e993f34ec0d1",
    "ats": "ashby",
@@ -20690,56 +20135,6 @@
     "go",
     "typescript"
    ]
-  },
-  {
-   "company": "ServiceNow",
-   "title": "Machine Learning Engineer, GAI Search Relevance - Moveworks",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000138178124-machine-learning-engineer-gai-search-relevance-moveworks",
-   "ats": "smartrecruiters",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Mountain View, CALIFORNIA, us"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "2026-07-16",
-   "first_seen": "2026-10-09",
-   "pay": "$139k–$216k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "golang"
-   ]
-  },
-  {
-   "company": "ServiceNow",
-   "title": "Agentic Search Infrastructure Engineer - Moveworks",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000130592199-agentic-search-infrastructure-engineer-moveworks",
-   "ats": "smartrecruiters",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Mountain View, CALIFORNIA, us"
-   ],
-   "remote": false,
-   "dept": "",
-   "posted": "2026-06-05",
-   "first_seen": "2026-10-09",
-   "pay": "",
-   "yoe_min": 1,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- 1+ years of full-time industry experience."
-   ],
-   "level_text": [],
-   "role_hits": [
-    "infrastructure"
-   ],
-   "lang_hits": []
   },
   {
    "company": "Sentry",
@@ -21962,32 +21357,6 @@
   {
    "company": "Point72",
    "title": "Quantitative Software Developer",
-   "url": "https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "nyc",
-   "locations": [
-    "New York",
-    "New York, New York, United States"
-   ],
-   "remote": false,
-   "dept": "Quant Management",
-   "posted": "2025-06-10",
-   "first_seen": "2026-10-09",
-   "pay": "",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "c++",
-    "python"
-   ]
-  },
-  {
-   "company": "Point72",
-   "title": "Quantitative Software Developer",
    "url": "https://boards.greenhouse.io/point72/jobs/7825863002?gh_jid=7825863002",
    "ats": "greenhouse",
    "source": "curated",
@@ -22009,6 +21378,32 @@
    "level_text": [],
    "role_hits": [],
    "lang_hits": [
+    "python"
+   ]
+  },
+  {
+   "company": "Point72",
+   "title": "Quantitative Software Developer",
+   "url": "https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002",
+   "ats": "greenhouse",
+   "source": "curated",
+   "tier": "nyc",
+   "locations": [
+    "New York",
+    "New York, New York, United States"
+   ],
+   "remote": false,
+   "dept": "Quant Management",
+   "posted": "2025-06-10",
+   "first_seen": "2026-10-09",
+   "pay": "",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [],
+   "lang_hits": [
+    "c++",
     "python"
    ]
   },
@@ -24481,30 +23876,6 @@
   },
   {
    "company": "OpenAI",
-   "title": "Camera Software Engineer, Consumer Devices",
-   "url": "https://jobs.ashbyhq.com/openai/1dc05fc7-ceb7-4827-a905-9d1beb77a4a0",
-   "ats": "ashby",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "San Francisco"
-   ],
-   "remote": false,
-   "dept": "Consumer Devices / Software",
-   "posted": "2025-12-23",
-   "first_seen": "2026-10-09",
-   "pay": "$347K - $385K",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "c++"
-   ]
-  },
-  {
-   "company": "OpenAI",
    "title": "Software Engineer, Codex Enterprise",
    "url": "https://jobs.ashbyhq.com/openai/89f58eb2-519f-4a36-8be0-2e594724e1bc",
    "ats": "ashby",
@@ -25906,29 +25277,26 @@
   },
   {
    "company": "Netflix",
-   "title": "Software Engineer 6 - Ads Identity & Privacy",
-   "url": "https://explore.jobs.netflix.net/careers/job/790303283925",
+   "title": "Software Engineer 5 - Ads Forecasting and Simulation",
+   "url": "https://explore.jobs.netflix.net/careers/job/790317562896",
    "ats": "eightfold",
    "source": "curated",
    "tier": "nyc",
    "locations": [
-    "New York,New York,United States of America"
+    "New York,New York,United States of America",
+    "Los Gatos,California,United States of America"
    ],
    "remote": false,
    "dept": "Engineering",
-   "posted": "2025-06-03",
+   "posted": "2026-07-28",
    "first_seen": "2026-10-09",
-   "pay": "$499k–$900k",
+   "pay": "$388k–$558k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
    "level_text": [],
    "role_hits": [],
-   "lang_hits": [
-    "c++",
-    "java",
-    "python"
-   ]
+   "lang_hits": []
   },
   {
    "company": "Netflix",
@@ -25953,6 +25321,59 @@
    "role_hits": [],
    "lang_hits": [
     "c++"
+   ]
+  },
+  {
+   "company": "Netflix",
+   "title": "Software Engineer 5 - Ads Engineering",
+   "url": "https://explore.jobs.netflix.net/careers/job/790314629098",
+   "ats": "eightfold",
+   "source": "curated",
+   "tier": "nyc",
+   "locations": [
+    "New York,New York,United States of America",
+    "Los Gatos,California,United States of America",
+    "Seattle,Washington,United States of America",
+    "Los Angeles,California,United States of America"
+   ],
+   "remote": false,
+   "dept": "Engineering",
+   "posted": "2026-03-03",
+   "first_seen": "2026-10-09",
+   "pay": "$388k–$558k",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [],
+   "lang_hits": [
+    "go"
+   ]
+  },
+  {
+   "company": "Netflix",
+   "title": "Software Engineer 6 - Ads Identity & Privacy",
+   "url": "https://explore.jobs.netflix.net/careers/job/790303283925",
+   "ats": "eightfold",
+   "source": "curated",
+   "tier": "nyc",
+   "locations": [
+    "New York,New York,United States of America"
+   ],
+   "remote": false,
+   "dept": "Engineering",
+   "posted": "2025-06-03",
+   "first_seen": "2026-10-09",
+   "pay": "$499k–$930k",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [],
+   "lang_hits": [
+    "c++",
+    "java",
+    "python"
    ]
   },
   {
@@ -25982,29 +25403,6 @@
   },
   {
    "company": "Netflix",
-   "title": "Software Engineer 5 - Ads Forecasting and Simulation",
-   "url": "https://explore.jobs.netflix.net/careers/job/790317562896",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "nyc",
-   "locations": [
-    "New York,New York,United States of America",
-    "Los Gatos,California,United States of America"
-   ],
-   "remote": false,
-   "dept": "Engineering",
-   "posted": "2026-07-28",
-   "first_seen": "2026-10-09",
-   "pay": "$388k–$558k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": []
-  },
-  {
-   "company": "Netflix",
    "title": "Software Engineer 4 - Ads Engineering",
    "url": "https://explore.jobs.netflix.net/careers/job/790313529500",
    "ats": "eightfold",
@@ -26019,33 +25417,6 @@
    "posted": "2026-01-07",
    "first_seen": "2026-10-09",
    "pay": "$250k–$413k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "go"
-   ]
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Engineer 5 - Ads Engineering",
-   "url": "https://explore.jobs.netflix.net/careers/job/790314629098",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "nyc",
-   "locations": [
-    "New York,New York,United States of America",
-    "Los Gatos,California,United States of America",
-    "Seattle,Washington,United States of America",
-    "Los Angeles,California,United States of America"
-   ],
-   "remote": false,
-   "dept": "Engineering",
-   "posted": "2026-03-03",
-   "first_seen": "2026-10-09",
-   "pay": "$388k–$558k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -26264,7 +25635,7 @@
    "dept": "Data & Insights",
    "posted": "2025-04-23",
    "first_seen": "2026-10-09",
-   "pay": "$466k–$750k",
+   "pay": "$500k–$860k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -26296,7 +25667,7 @@
    "dept": "Engineering",
    "posted": "2026-06-22",
    "first_seen": "2026-10-09",
-   "pay": "$499k–$900k",
+   "pay": "$499k–$930k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -26323,7 +25694,7 @@
    "dept": "Data & Insights",
    "posted": "2026-07-30",
    "first_seen": "2026-10-09",
-   "pay": "$340k–$510k",
+   "pay": "$320k–$500k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -26353,7 +25724,7 @@
    "dept": "Data & Insights",
    "posted": "2026-08-11",
    "first_seen": "2026-10-09",
-   "pay": "$330k–$566k",
+   "pay": "$310k–$520k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -26366,183 +25737,6 @@
    ],
    "lang_hits": [
     "go",
-    "python"
-   ]
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Engineer 5 - TV Client Foundations",
-   "url": "https://explore.jobs.netflix.net/careers/job/790317890482",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "remote_us",
-   "locations": [
-    "Remote, United States"
-   ],
-   "remote": false,
-   "dept": "Engineering",
-   "posted": "2026-08-18",
-   "first_seen": "2026-10-09",
-   "pay": "$388k–$558k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "c++",
-    "typescript"
-   ]
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Engineer 3- Ink",
-   "url": "https://explore.jobs.netflix.net/careers/job/790317144081",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Los Angeles,California,United States of America",
-    "Los Gatos,California,United States of America"
-   ],
-   "remote": false,
-   "dept": "Inkubator",
-   "posted": "2026-07-15",
-   "first_seen": "2026-10-09",
-   "pay": "$180k–$266k",
-   "yoe_min": null,
-   "yoe_pref": 3,
-   "yoe_text": [
-    "[preferred] - 3-5 years of software engineering experience, preferably supporting animation studios and pipelines"
-   ],
-   "level_text": [
-    "- Partner with senior software engineers to evaluate internal and external algo developments in the context of creative requirements to support artists and technical directors on s",
-    "- Familiarity with modern and emerging software development technologies (e.g. Claude Code) and the ability to partner with senior team members to develop and integrate scalable wo"
-   ],
-   "role_hits": [],
-   "lang_hits": []
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Engineer 5 - Ads Pricing & Packaging",
-   "url": "https://explore.jobs.netflix.net/careers/job/790316857527",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Los Gatos,California,United States of America"
-   ],
-   "remote": false,
-   "dept": "Engineering",
-   "posted": "2026-06-15",
-   "first_seen": "2026-10-09",
-   "pay": "$388k–$619k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": []
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Engineer 6 - Ads Conversions API",
-   "url": "https://explore.jobs.netflix.net/careers/job/790315141431",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "remote_us",
-   "locations": [
-    "Remote, United States"
-   ],
-   "remote": false,
-   "dept": "Engineering",
-   "posted": "2026-05-18",
-   "first_seen": "2026-10-09",
-   "pay": "$499k–$900k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "api"
-   ],
-   "lang_hits": []
-  },
-  {
-   "company": "Netflix",
-   "title": "Machine Learning Engineer 5 - Ads Signals & Targeting",
-   "url": "https://explore.jobs.netflix.net/careers/job/790315141427",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "remote_us",
-   "locations": [
-    "Remote, United States"
-   ],
-   "remote": false,
-   "dept": "Data & Insights",
-   "posted": "2026-05-18",
-   "first_seen": "2026-10-09",
-   "pay": "$466k–$750k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "c++",
-    "java",
-    "python",
-    "scala"
-   ]
-  },
-  {
-   "company": "Netflix",
-   "title": "Security Engineer 5 - Cloud Architecture, Tooling and Security",
-   "url": "https://explore.jobs.netflix.net/careers/job/790316013491",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "remote_us",
-   "locations": [
-    "Remote, United States"
-   ],
-   "remote": false,
-   "dept": "Engineering",
-   "posted": "2026-05-21",
-   "first_seen": "2026-10-09",
-   "pay": "$400k–$680k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [
-    "- Prior experience in an L5 role driving mid-complexity projects independently and navigating ambiguity."
-   ],
-   "role_hits": [
-    "cloud"
-   ],
-   "lang_hits": []
-  },
-  {
-   "company": "Netflix",
-   "title": "Security Engineer 5 - IAM",
-   "url": "https://explore.jobs.netflix.net/careers/job/790317280456",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "remote_us",
-   "locations": [
-    "Remote, United States"
-   ],
-   "remote": false,
-   "dept": "Engineering",
-   "posted": "2026-07-27",
-   "first_seen": "2026-10-09",
-   "pay": "$400k–$680k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "java",
     "python"
    ]
   },
@@ -27110,41 +26304,6 @@
    "role_hits": [],
    "lang_hits": [
     "c++"
-   ]
-  },
-  {
-   "company": "IMC",
-   "title": "Data Engineer",
-   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4439297101",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Chicago, United States",
-    "Chicago, United States"
-   ],
-   "remote": false,
-   "dept": "Systems & Infrastructure (Group)",
-   "posted": "2025-06-10",
-   "first_seen": "2026-10-09",
-   "pay": "$175k–$225k",
-   "yoe_min": 2,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- 5+ years experience working in a mature data engineering environment",
-    "- 3+ years of experience building Kafka streaming applications and/or maintaining Kafka clusters",
-    "- 2+ years of experience building applications/pipelines with Big Data backends (S3, HDFS, Databricks, Iceberg, etc)"
-   ],
-   "level_text": [
-    "We are seeking a dedicated and experienced Data Engineer to join our Chicago team. The ideal candidate is energized by working in a cutting-edge environment that enables IMC to con"
-   ],
-   "role_hits": [
-    "infrastructure",
-    "systems"
-   ],
-   "lang_hits": [
-    "java",
-    "python"
    ]
   },
   {
@@ -28158,7 +27317,7 @@
     "Germany"
    ],
    "remote": true,
-   "dept": "Engineering & Product / Internal DX",
+   "dept": "Engineering & Product / Agents",
    "posted": "2026-10-07",
    "first_seen": "2026-10-09",
    "pay": "",
@@ -28189,7 +27348,7 @@
     "Sofia"
    ],
    "remote": true,
-   "dept": "Engineering & Product / Agents - Core",
+   "dept": "Engineering & Product / Agents",
    "posted": "2024-09-06",
    "first_seen": "2026-10-09",
    "pay": "",
@@ -28197,9 +27356,7 @@
    "yoe_pref": null,
    "yoe_text": [],
    "level_text": [],
-   "role_hits": [
-    "core"
-   ],
+   "role_hits": [],
    "lang_hits": [
     "python",
     "typescript"
@@ -28745,38 +27902,6 @@
   {
    "company": "DRW",
    "title": "Software Engineer, Cumberland/Options Tools Engineering",
-   "url": "https://job-boards.greenhouse.io/drweng/jobs/7392396",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "nyc",
-   "locations": [
-    "New York City",
-    "New York, NY, United States"
-   ],
-   "remote": false,
-   "dept": "FICC Options Execution Software Engineering",
-   "posted": "2025-11-12",
-   "first_seen": "2026-10-09",
-   "pay": "$175k–$225k",
-   "yoe_min": 2,
-   "yoe_pref": null,
-   "yoe_text": [
-    "- A minimum of 2+ years’ experience using Python, Java, C++, and can work comfortably in multiple programming languages"
-   ],
-   "level_text": [],
-   "role_hits": [
-    "execution"
-   ],
-   "lang_hits": [
-    "c++",
-    "java",
-    "python",
-    "typescript"
-   ]
-  },
-  {
-   "company": "DRW",
-   "title": "Software Engineer, Cumberland/Options Tools Engineering",
    "url": "https://job-boards.greenhouse.io/drweng/jobs/7288315",
    "ats": "greenhouse",
    "source": "curated",
@@ -28808,18 +27933,50 @@
   },
   {
    "company": "DRW",
-   "title": "Software Engineer, Research – Cumberland Systematic",
-   "url": "https://job-boards.greenhouse.io/drweng/jobs/7743648",
+   "title": "Software Engineer, Cumberland/Options Tools Engineering",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/7392396",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "nyc",
    "locations": [
     "New York City",
+    "New York, NY, United States"
+   ],
+   "remote": false,
+   "dept": "FICC Options Execution Software Engineering",
+   "posted": "2025-11-12",
+   "first_seen": "2026-10-09",
+   "pay": "$175k–$225k",
+   "yoe_min": 2,
+   "yoe_pref": null,
+   "yoe_text": [
+    "- A minimum of 2+ years’ experience using Python, Java, C++, and can work comfortably in multiple programming languages"
+   ],
+   "level_text": [],
+   "role_hits": [
+    "execution"
+   ],
+   "lang_hits": [
+    "c++",
+    "java",
+    "python",
+    "typescript"
+   ]
+  },
+  {
+   "company": "DRW",
+   "title": "Software Engineer, Research – Cumberland Systematic",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/7283668",
+   "ats": "greenhouse",
+   "source": "curated",
+   "tier": "us_other",
+   "locations": [
+    "Chicago",
     "Chicago, IL, United States"
    ],
    "remote": false,
    "dept": "Cumberland Engineering & DevOps",
-   "posted": "2026-03-23",
+   "posted": "2025-09-30",
    "first_seen": "2026-10-09",
    "pay": "$175k–$225k",
    "yoe_min": null,
@@ -28837,17 +27994,17 @@
   {
    "company": "DRW",
    "title": "Software Engineer, Research – Cumberland Systematic",
-   "url": "https://job-boards.greenhouse.io/drweng/jobs/7283668",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/7743648",
    "ats": "greenhouse",
    "source": "curated",
-   "tier": "us_other",
+   "tier": "nyc",
    "locations": [
-    "Chicago",
+    "New York City",
     "Chicago, IL, United States"
    ],
    "remote": false,
    "dept": "Cumberland Engineering & DevOps",
-   "posted": "2025-09-30",
+   "posted": "2026-03-23",
    "first_seen": "2026-10-09",
    "pay": "$175k–$225k",
    "yoe_min": null,
@@ -30439,29 +29596,6 @@
   },
   {
    "company": "Anthropic",
-   "title": "Red Team Engineer, Safeguards",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5320469008",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "San Francisco, CA",
-    "US"
-   ],
-   "remote": false,
-   "dept": "Safeguards (Trust & Safety)",
-   "posted": "2026-07-10",
-   "first_seen": "2026-10-09",
-   "pay": "$320k–$405k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": []
-  },
-  {
-   "company": "Anthropic",
    "title": "Research Engineer, Code RL (Reinforcement Learning)",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5254364008",
    "ats": "greenhouse",
@@ -31112,7 +30246,7 @@
   {
    "company": "Anduril",
    "title": "Computer Vision Engineer, Space",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
@@ -31141,7 +30275,7 @@
   {
    "company": "Anduril",
    "title": "Computer Vision Engineer, Space",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
@@ -31387,38 +30521,6 @@
   },
   {
    "company": "Anduril",
-   "title": "Machine Learning Tracking Engineer",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5248869007?gh_jid=5248869007",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Waltham, Massachusetts, United States",
-    "Waltham, Massachusetts, United States"
-   ],
-   "remote": false,
-   "dept": "Mission Systems : Battlespace Awareness Engineering : Battlespace Awareness C2 Systems",
-   "posted": "2026-09-24",
-   "first_seen": "2026-10-09",
-   "pay": "$191k–$254k",
-   "yoe_min": null,
-   "yoe_pref": 2,
-   "yoe_text": [
-    "[preferred] - Master's, PhD, or 2–3+ years of professional experience in machine learning, especially model deployment"
-   ],
-   "level_text": [],
-   "role_hits": [
-    "systems"
-   ],
-   "lang_hits": [
-    "c++",
-    "python",
-    "rust",
-    "typescript"
-   ]
-  },
-  {
-   "company": "Anduril",
    "title": "Maritime Technical Operations Engineer",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5139926007?gh_jid=5139926007",
    "ats": "greenhouse",
@@ -31626,12 +30728,12 @@
   {
    "company": "Anduril",
    "title": "Mission Software Engineer - Undersea Reconnaissance & Strike",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5226471007?gh_jid=5226471007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5226473007?gh_jid=5226473007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Boston, Massachusetts, United States",
+    "Washington, District of Columbia, United States",
     "Quincy, Massachusetts, United States"
    ],
    "remote": false,
@@ -31654,12 +30756,12 @@
   {
    "company": "Anduril",
    "title": "Mission Software Engineer - Undersea Reconnaissance & Strike",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5226473007?gh_jid=5226473007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5226471007?gh_jid=5226471007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Washington, District of Columbia, United States",
+    "Boston, Massachusetts, United States",
     "Quincy, Massachusetts, United States"
    ],
    "remote": false,
@@ -31908,6 +31010,34 @@
   {
    "company": "Anduril",
    "title": "Product Security Engineer, Programs",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183808007?gh_jid=5183808007",
+   "ats": "greenhouse",
+   "source": "curated",
+   "tier": "us_other",
+   "locations": [
+    "Quincy, Massachusetts, United States",
+    "Costa Mesa, California, United States"
+   ],
+   "remote": false,
+   "dept": "Corporate Technology : Product Security : Product Security",
+   "posted": "2026-07-09",
+   "first_seen": "2026-10-09",
+   "pay": "$184k–$240k",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [],
+   "lang_hits": [
+    "c++",
+    "golang",
+    "python",
+    "rust"
+   ]
+  },
+  {
+   "company": "Anduril",
+   "title": "Product Security Engineer, Programs",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5041620007?gh_jid=5041620007",
    "ats": "greenhouse",
    "source": "curated",
@@ -31947,34 +31077,6 @@
    "remote": false,
    "dept": "Corporate Technology : Product Security : Product Security",
    "posted": "2026-02-04",
-   "first_seen": "2026-10-09",
-   "pay": "$184k–$240k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [],
-   "lang_hits": [
-    "c++",
-    "golang",
-    "python",
-    "rust"
-   ]
-  },
-  {
-   "company": "Anduril",
-   "title": "Product Security Engineer, Programs",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183808007?gh_jid=5183808007",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Quincy, Massachusetts, United States",
-    "Costa Mesa, California, United States"
-   ],
-   "remote": false,
-   "dept": "Corporate Technology : Product Security : Product Security",
-   "posted": "2026-07-09",
    "first_seen": "2026-10-09",
    "pay": "$184k–$240k",
    "yoe_min": null,
@@ -32184,35 +31286,6 @@
    "lang_hits": [
     "c++",
     "python"
-   ]
-  },
-  {
-   "company": "Anduril",
-   "title": "Software Engineer, AI Platform",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5210930007?gh_jid=5210930007",
-   "ats": "greenhouse",
-   "source": "curated",
-   "tier": "us_other",
-   "locations": [
-    "Boston, Massachusetts, United States",
-    "Seattle, Washington, United States"
-   ],
-   "remote": false,
-   "dept": "Software : Software Platform : Software Quality & Integration",
-   "posted": "2026-08-12",
-   "first_seen": "2026-10-09",
-   "pay": "$167k–$222k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "platform"
-   ],
-   "lang_hits": [
-    "c++",
-    "python",
-    "rust"
    ]
   },
   {
@@ -33384,25 +32457,11 @@
    "url": "https://jobs.apple.com/en-us/details/200687461-2459/machine-learning-scientist-apple-services-engineering-genai-ml-frameworks"
   },
   {
-   "company": "Microsoft",
-   "title": "Software Engineer II- Copilot, Agents and Platforms",
-   "req_min": 2,
-   "pref_max": 5,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557055713"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Azure Cloud Infrastructure Engineer",
-   "req_min": 4,
-   "pref_max": 8,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556983222"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Member of Technical Staff - Responsible AI (CoreAI)",
-   "req_min": 2,
-   "pref_max": 6,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556753211"
+   "company": "Netflix",
+   "title": "Software Engineer 5 - Ads Account Foundations",
+   "req_min": 5,
+   "pref_max": 2,
+   "url": "https://explore.jobs.netflix.net/careers/job/790319816796"
   },
   {
    "company": "Netflix",
@@ -33413,24 +32472,10 @@
   },
   {
    "company": "Netflix",
-   "title": "Software Engineer 5 - Ads Account Foundations",
-   "req_min": 5,
-   "pref_max": 2,
-   "url": "https://explore.jobs.netflix.net/careers/job/790319816796"
-  },
-  {
-   "company": "Netflix",
    "title": "Software Engineer 6 - Creative Studio",
    "req_min": 9,
    "pref_max": null,
    "url": "https://explore.jobs.netflix.net/careers/job/790315757011"
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Engineer 5 - Ads Signals & Targeting",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "https://explore.jobs.netflix.net/careers/job/790319856035"
   },
   {
    "company": "Netflix",
@@ -33441,17 +32486,17 @@
   },
   {
    "company": "Netflix",
+   "title": "Software Engineer 5 – Agent Platform, AI Platform",
+   "req_min": 8,
+   "pref_max": null,
+   "url": "https://explore.jobs.netflix.net/careers/job/790316292023"
+  },
+  {
+   "company": "Netflix",
    "title": "Software Engineer in Test 5 - Discovery & Viewing Experiences",
    "req_min": 8,
    "pref_max": null,
    "url": "https://explore.jobs.netflix.net/careers/job/790319386313"
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Engineer 6 - Ads Account Foundations",
-   "req_min": 4,
-   "pref_max": null,
-   "url": "https://explore.jobs.netflix.net/careers/job/790315922662"
   },
   {
    "company": "Netflix",
@@ -33462,10 +32507,10 @@
   },
   {
    "company": "Netflix",
-   "title": "Software Engineer 5 – Agent Platform, AI Platform",
-   "req_min": 8,
+   "title": "Software Engineer 6 - Ads Account Foundations",
+   "req_min": 4,
    "pref_max": null,
-   "url": "https://explore.jobs.netflix.net/careers/job/790316292023"
+   "url": "https://explore.jobs.netflix.net/careers/job/790315922662"
   },
   {
    "company": "Netflix",
@@ -33497,13 +32542,6 @@
   },
   {
    "company": "Netflix",
-   "title": "Machine Learning Engineer 5 - Decisioning & Optimization",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://explore.jobs.netflix.net/careers/job/790302428910"
-  },
-  {
-   "company": "Netflix",
    "title": "Distributed Systems Engineer 5 - Core Ad Serving Platform",
    "req_min": 4,
    "pref_max": null,
@@ -33511,10 +32549,10 @@
   },
   {
    "company": "Netflix",
-   "title": "Software Engineer 4 - TV & Web Player",
+   "title": "Machine Learning Engineer 5 - Decisioning & Optimization",
    "req_min": 3,
    "pref_max": null,
-   "url": "https://explore.jobs.netflix.net/careers/job/790319328735"
+   "url": "https://explore.jobs.netflix.net/careers/job/790302428910"
   },
   {
    "company": "Netflix",
@@ -33525,73 +32563,17 @@
   },
   {
    "company": "Netflix",
+   "title": "Software Engineer 4 - TV & Web Player",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://explore.jobs.netflix.net/careers/job/790319328735"
+  },
+  {
+   "company": "Netflix",
    "title": "Software Engineer 4 - Revenue Infrastructure",
    "req_min": 3,
    "pref_max": null,
    "url": "https://explore.jobs.netflix.net/careers/job/790318597004"
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Engineer 4- Ink",
-   "req_min": null,
-   "pref_max": 6,
-   "url": "https://explore.jobs.netflix.net/careers/job/790317940553"
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Engineer 5 - Member, Commerce & Games Engineering",
-   "req_min": 6,
-   "pref_max": null,
-   "url": "https://explore.jobs.netflix.net/careers/job/790298021186"
-  },
-  {
-   "company": "Netflix",
-   "title": "Research Engineer 6 - TL, Messaging Algorithms",
-   "req_min": 10,
-   "pref_max": null,
-   "url": "https://explore.jobs.netflix.net/careers/job/790319389829"
-  },
-  {
-   "company": "Netflix",
-   "title": "Broadcast Operations Engineer (L4) - Live Broadcast Tech",
-   "req_min": null,
-   "pref_max": 5,
-   "url": "https://explore.jobs.netflix.net/careers/job/790318310969"
-  },
-  {
-   "company": "Salesforce",
-   "title": "Software Engineering PMTS",
-   "req_min": 10,
-   "pref_max": null,
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR369978"
-  },
-  {
-   "company": "Salesforce",
-   "title": "Network Engineer",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Network-Engineer_JR366826"
-  },
-  {
-   "company": "Salesforce",
-   "title": "Software Engineering PMTS",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR369833"
-  },
-  {
-   "company": "Salesforce",
-   "title": "Software Engineering PMTS",
-   "req_min": 10,
-   "pref_max": null,
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR368557"
-  },
-  {
-   "company": "Salesforce",
-   "title": "Software Engineering PMTS",
-   "req_min": 8,
-   "pref_max": null,
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-PMTS_JR369665"
   },
   {
    "company": "Anthropic",
@@ -33669,20 +32651,6 @@
    "req_min": 10,
    "pref_max": null,
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468374008"
-  },
-  {
-   "company": "Anthropic",
-   "title": "Data Engineer, Billing & Payments",
-   "req_min": null,
-   "pref_max": 5,
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450099008"
-  },
-  {
-   "company": "Anthropic",
-   "title": "Data Engineer, Product",
-   "req_min": null,
-   "pref_max": 7,
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5448481008"
   },
   {
    "company": "Anthropic",
@@ -34260,13 +33228,6 @@
   },
   {
    "company": "OpenAI",
-   "title": "Fire Protection Engineer",
-   "req_min": 8,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/openai/8ff67de2-7ee8-4d9d-bef4-dadabeeaf312"
-  },
-  {
-   "company": "OpenAI",
    "title": "Full Stack Software Engineer, Consumer Health",
    "req_min": 5,
    "pref_max": null,
@@ -34334,34 +33295,6 @@
    "req_min": null,
    "pref_max": 5,
    "url": "https://jobs.ashbyhq.com/mistral.ai/fe471824-c80a-4ea4-9625-2217f81c52ae"
-  },
-  {
-   "company": "Cohere",
-   "title": "Member of Technical Staff, Security",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/cohere/cb981ecd-a161-482c-8d8e-5f19bb6e7fdd"
-  },
-  {
-   "company": "Cohere",
-   "title": "Member of Technical Staff, Model Efficiency",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/cohere/2a989030-6d14-4924-88c1-d878911e26fa"
-  },
-  {
-   "company": "Cohere",
-   "title": "Software Engineer, Security Agents",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/cohere/1b909aeb-1221-476f-88fe-8300a2065975"
-  },
-  {
-   "company": "Cohere",
-   "title": "Software Engineer, Security",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/cohere/a10a96b5-f772-466d-9297-f021f78ca9c0"
   },
   {
    "company": "Perplexity",
@@ -34516,6 +33449,13 @@
    "req_min": 4,
    "pref_max": null,
    "url": "https://jobs.ashbyhq.com/Perplexity/4c316774-abea-47d9-b681-5fdc005e4229"
+  },
+  {
+   "company": "Perplexity",
+   "title": "Member of Technical Staff (Software Engineer, Privacy)",
+   "req_min": 4,
+   "pref_max": null,
+   "url": "https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44"
   },
   {
    "company": "Scale AI",
@@ -34847,13 +33787,6 @@
    "url": "https://coreweave.com/careers/job?4656273006&board=coreweave&gh_jid=4656273006"
   },
   {
-   "company": "Lambda",
-   "title": "Software Engineer - Data Center Tooling",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/Lambda/08addfcf-1466-4bea-a72e-07fb5b29fb97"
-  },
-  {
    "company": "Cerebras",
    "title": "Software Supply Chain Security Engineer",
    "req_min": 8,
@@ -35036,6 +33969,27 @@
    "url": "https://jobs.ashbyhq.com/harvey/2afeecc1-d272-4562-a8df-50f720f5991d"
   },
   {
+   "company": "Harvey",
+   "title": "Research Engineer / Scientist, Reinforcement Learning",
+   "req_min": 7,
+   "pref_max": null,
+   "url": "https://jobs.ashbyhq.com/harvey/db7a2623-bc3c-4db9-b1e3-500c2622d194"
+  },
+  {
+   "company": "Harvey",
+   "title": "Research Engineer, Infrastructure",
+   "req_min": 7,
+   "pref_max": null,
+   "url": "https://jobs.ashbyhq.com/harvey/7d5946ab-9b70-4c33-9e0f-cadbf0b892aa"
+  },
+  {
+   "company": "Harvey",
+   "title": "Research Engineer / Scientist, Data & Evals",
+   "req_min": 7,
+   "pref_max": null,
+   "url": "https://jobs.ashbyhq.com/harvey/46912896-5a97-4955-ae27-1b110b3487ec"
+  },
+  {
    "company": "Glean",
    "title": "AI Engineer - Data and Evals",
    "req_min": null,
@@ -35121,13 +34075,6 @@
   },
   {
    "company": "Hebbia",
-   "title": "Software Engineer, Infrastructure",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/hebbia-ai/6e802704-ce96-4110-9db3-6e02dc28d615"
-  },
-  {
-   "company": "Hebbia",
    "title": "Platform Engineer, Document Intelligence",
    "req_min": 5,
    "pref_max": null,
@@ -35197,256 +34144,382 @@
    "url": "https://jobs.ashbyhq.com/anyscale/81809616-ef2f-44f8-bcee-d1e17749f45d"
   },
   {
-   "company": "Physical Intelligence",
-   "title": "ML Infra Engineer, Platform",
-   "req_min": 4,
+   "company": "Airbnb",
+   "title": "Operations Engineer, BizTech",
+   "req_min": 3,
    "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/physicalintelligence/16093ed0-49de-429e-81d4-6d8b5d715c01"
+   "url": "https://careers.airbnb.com/positions/8074955?gh_jid=8074955"
   },
   {
-   "company": "Physical Intelligence",
-   "title": "Robot Integration Engineer",
+   "company": "DoorDash",
+   "title": "Robotics Software Engineer - Labs, DoorDash Air",
    "req_min": 5,
    "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/physicalintelligence/8e9830f4-89ba-46e6-ab73-648c550aaf3c"
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6682078"
   },
   {
-   "company": "Physical Intelligence",
-   "title": "Software Engineer, Data Quality ",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/physicalintelligence/c01b0e18-5eb8-4255-a10a-7e9a171676b7"
-  },
-  {
-   "company": "Physical Intelligence",
-   "title": "IT Operations Engineer",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/physicalintelligence/16bfcb45-4056-4e8d-b1d7-7411fffeb5a1"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Deployment Engineer, Commercial Sites",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4674403006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Deployment Engineer (Data Collection)",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4696724006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Helix AI Engineer, Backend ",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4685172006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Helix AI Engineer, Training Performance",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4705296006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Helix AI Engineer, Video Data Infrastructure ",
-   "req_min": 4,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4345915006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Security Engineer, Application Security",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4620050006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Security Engineer, Detection and Response",
+   "company": "DoorDash",
+   "title": "Software Engineer, Backend - DoorDash Air",
    "req_min": 6,
    "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4720675006"
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6599474"
   },
   {
-   "company": "Figure AI",
-   "title": "Security Engineer, Enterprise Security",
+   "company": "DoorDash",
+   "title": "Software Engineer, Cloud Infrastructure",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8180903"
+  },
+  {
+   "company": "DoorDash",
+   "title": "Software Engineer, Data and AI Platform",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192187"
+  },
+  {
+   "company": "DoorDash",
+   "title": "Software Engineer, Data Engineering",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192116"
+  },
+  {
+   "company": "DoorDash",
+   "title": "Software Engineer, Machine Learning Platform - Gen AI",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8264542"
+  },
+  {
+   "company": "DoorDash",
+   "title": "Software Engineer, Storage - Distributed Caching",
    "req_min": 6,
    "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4714390006"
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8191134"
   },
   {
-   "company": "Figure AI",
-   "title": "Security Engineer, Product and Device Security",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4555450006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Software Engineer, Privacy & Data Governance",
-   "req_min": 8,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4690871006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Software Engineer, Service & Operations",
-   "req_min": 4,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4713838006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "State Estimation Engineer, Data Collection Systems",
-   "req_min": 4,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4706280006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Supplier Quality Engineer",
-   "req_min": 4,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4660300006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Systems Integration Engineer - Actuation Systems",
+   "company": "DoorDash",
+   "title": "Software Engineer, Visualization Tools | DoorDash Labs ",
    "req_min": 5,
    "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4626247006"
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8212984"
   },
   {
-   "company": "Figure AI",
-   "title": "Systems Integration Engineer - Hand Subsystem",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4612612006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Test Automation Engineer",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4613433006"
-  },
-  {
-   "company": "Figure AI",
-   "title": "Wire Harness Engineer",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4697402006"
-  },
-  {
-   "company": "Decagon",
-   "title": "Software Engineer, Developer Platform",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/decagon/491d67c4-b877-4ddc-895a-496eed6777ed"
-  },
-  {
-   "company": "Decagon",
-   "title": "AI Acceleration Engineer",
-   "req_min": 6,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/decagon/c68de30e-1293-48bd-8f8e-dbbbb7d204b9"
-  },
-  {
-   "company": "Decagon",
-   "title": "Business Operations, Analytics Engineer",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "https://jobs.ashbyhq.com/decagon/d5af97d3-e615-4387-8636-8a461e8677f2"
-  },
-  {
-   "company": "Block",
-   "title": "Security Engineer - Network Edge Security",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "http://block.xyz/careers/jobs/5427855008?gh_jid=5427855008"
-  },
-  {
-   "company": "Block",
-   "title": "Software Engineer, Payment Interfaces",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "http://block.xyz/careers/jobs/5426213008?gh_jid=5426213008"
-  },
-  {
-   "company": "Block",
-   "title": "Software Engineer, Privacy Engineering",
-   "req_min": 5,
-   "pref_max": null,
-   "url": "http://block.xyz/careers/jobs/5418586008?gh_jid=5418586008"
-  },
-  {
-   "company": "Block",
-   "title": "Software Engineer, Program Engineering",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "http://block.xyz/careers/jobs/5427880008?gh_jid=5427880008"
-  },
-  {
-   "company": "Block",
-   "title": "Software Engineer, Reconciliation & Reporting",
-   "req_min": 3,
-   "pref_max": null,
-   "url": "http://block.xyz/careers/jobs/5369941008?gh_jid=5369941008"
-  },
-  {
-   "company": "Stripe",
-   "title": "AI Engineer",
-   "req_min": 4,
-   "pref_max": null,
-   "url": "https://stripe.com/jobs/search?gh_jid=8144196"
-  },
-  {
-   "company": "Stripe",
-   "title": "Analytics Engineer",
+   "company": "DoorDash",
+   "title": "UTM Engineer - DoorDash Air",
    "req_min": null,
    "pref_max": 5,
-   "url": "https://stripe.com/jobs/search?gh_jid=8430938"
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8330693"
   },
   {
-   "company": "Stripe",
-   "title": "Creative Engineer, Stripe Creative Lab",
-   "req_min": 6,
-   "pref_max": null,
-   "url": "https://stripe.com/jobs/search?gh_jid=8283782"
-  },
-  {
-   "company": "Stripe",
-   "title": "Demo Engineer",
+   "company": "Reddit",
+   "title": "Machine Learning Engineer",
    "req_min": 3,
    "pref_max": null,
-   "url": "https://stripe.com/jobs/search?gh_jid=8338344"
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8433778"
   },
   {
-   "company": "Stripe",
-   "title": "Full Stack Engineer, Bridge",
-   "req_min": 6,
+   "company": "Reddit",
+   "title": "Software Engineer, Ads",
+   "req_min": 3,
    "pref_max": null,
-   "url": "https://stripe.com/jobs/search?gh_jid=8142764"
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/6512458"
   },
   {
-   "company": "Stripe",
-   "title": "Infrastructure Engineer, Privy",
-   "req_min": 8,
+   "company": "Reddit",
+   "title": "Software Engineer, Ads",
+   "req_min": 3,
    "pref_max": null,
-   "url": "https://stripe.com/jobs/search?gh_jid=7462961"
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/6469397"
   },
   {
-   "company": "Stripe",
-   "title": "Integration Engineer (Chicago) ",
+   "company": "Reddit",
+   "title": "Software Engineer, Consumer Engineering",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8172457"
+  },
+  {
+   "company": "Reddit",
+   "title": "Software Engineer, Content Platform",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8139781"
+  },
+  {
+   "company": "Spotify",
+   "title": "Backend Engineer - Data Infrastructure",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/spotify/ced2c220-6b5c-4e74-8e06-37d50985097c"
+  },
+  {
+   "company": "Spotify",
+   "title": "Security Engineer - Detection and Response",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/spotify/cb29d857-395b-401d-9749-367e666ff870"
+  },
+  {
+   "company": "Robinhood",
+   "title": "Offensive Security Engineer",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/robinhood/jobs/7460167?t=gh_src=&gh_jid=7460167"
+  },
+  {
+   "company": "Robinhood",
+   "title": "Software Engineer, Agentic Trading",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591"
+  },
+  {
+   "company": "Robinhood",
+   "title": "Software Engineer, Full Stack, Government Products",
+   "req_min": 4,
+   "pref_max": 4,
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "AI Security Research & Red Team Engineer",
    "req_min": 4,
    "pref_max": null,
-   "url": "https://stripe.com/jobs/search?gh_jid=7819426"
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Data Engineer",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8055118?gh_jid=8055118"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/7462801?gh_jid=7462801"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Enterprise Systems Developer- Order to Cash",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8224347?gh_jid=8224347"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Executive Assistant - Developer Platform",
+   "req_min": 6,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8360491?gh_jid=8360491"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Incident Response Engineer, SIRT",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8399197?gh_jid=8399197"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Network Deployment Engineer",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8099671?gh_jid=8099671"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Product Security Engineer",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8102768?gh_jid=8102768"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Software Engineer, Cloudflare for SaaS",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8250155?gh_jid=8250155"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Software Engineer, Deploy at Scale",
+   "req_min": 4,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/7302931?gh_jid=7302931"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Software Engineer - Egress (Go/Rust)",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8195746?gh_jid=8195746"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Software Engineer - Load Balancing",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8360609?gh_jid=8360609"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Software Engineer, R2 Gateway",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8155463?gh_jid=8155463"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Software Engineer (Threat Intelligence), Cloudforce One",
+   "req_min": 3,
+   "pref_max": 5,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/7309174?gh_jid=7309174"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "System Engineer, Behavioral Analysis",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8241822?gh_jid=8241822"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Systems Engineer, Product Platform Tools",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8089031?gh_jid=8089031"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Systems Engineer, SSL/TLS Team",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8130936?gh_jid=8130936"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Vulnerability Defense Software Engineer, Cloudforce One",
+   "req_min": null,
+   "pref_max": 5,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245503?gh_jid=8245503"
+  },
+  {
+   "company": "Palantir",
+   "title": "Backend Software Engineer - Data Connectors",
+   "req_min": 4,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/9aadca04-df88-4b46-95d8-c3b2628b30b0"
+  },
+  {
+   "company": "Palantir",
+   "title": "Information Security Engineer - Infrastructure Security",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/1e77a5e8-9843-4516-a186-7c24f0ff07a0"
+  },
+  {
+   "company": "Palantir",
+   "title": "Information Security Engineer - Infrastructure Security",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/4bfef5e0-6689-4db8-9ffe-ab6df6836845"
+  },
+  {
+   "company": "Palantir",
+   "title": "Information Security Engineer - Insider Risk",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/2127f3af-1fb3-4aa3-9aa1-eb06967e0166"
+  },
+  {
+   "company": "Palantir",
+   "title": "Information Security Engineer - Insider Risk",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/b0e1823a-fbe7-4c9d-a4d3-a1e738db2589"
+  },
+  {
+   "company": "Palantir",
+   "title": "Platform Engineer - Identity Infrastructure",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/721fe5ca-73b8-4223-826e-93a528194821"
+  },
+  {
+   "company": "Palantir",
+   "title": "Platform Engineer - Identity Infrastructure",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/a80afc2b-2564-4a98-84c2-34cdcc0402df"
+  },
+  {
+   "company": "Palantir",
+   "title": "Platform Engineer - Identity Infrastructure",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/cf08f44c-bf75-45ed-9fab-f4836e51013e"
+  },
+  {
+   "company": "Palantir",
+   "title": "Platform Intelligence Engineer",
+   "req_min": 3,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/a753a9e7-a361-426b-9c25-3cf2488c1730"
+  },
+  {
+   "company": "Palantir",
+   "title": "Security Systems Engineer",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/8704b8c0-80b3-48b1-a82c-939994a0316c"
+  },
+  {
+   "company": "Palantir",
+   "title": "Security Systems Engineer",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/98c244fc-444b-43ba-b152-30227191170b"
+  },
+  {
+   "company": "Palantir",
+   "title": "Security Systems Engineer",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/a9788f77-d6d2-4ef9-9d57-7002d587b84f"
+  },
+  {
+   "company": "Palantir",
+   "title": "Security Systems Engineer",
+   "req_min": 5,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/fdbc68df-8817-49dc-96f3-18a53f4fcd4c"
+  },
+  {
+   "company": "Palantir",
+   "title": "Site Reliability Engineer - US Government",
+   "req_min": null,
+   "pref_max": 4,
+   "url": "https://jobs.lever.co/palantir/211f99dc-269e-4f25-84d3-d73dea782080"
+  },
+  {
+   "company": "Palantir",
+   "title": "Software Engineer - Edge",
+   "req_min": 4,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/397fb983-47b7-4a53-a7df-f080f43f7720"
+  },
+  {
+   "company": "Palantir",
+   "title": "Software Engineer – Query Engines",
+   "req_min": 4,
+   "pref_max": null,
+   "url": "https://jobs.lever.co/palantir/a576c5ef-2a51-4522-9c98-bca5ac2abbb3"
   }
  ]
 }
