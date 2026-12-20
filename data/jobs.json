@@ -1,27 +1,24 @@
 {
- "generated_at": "2026-12-19T09:10:12+00:00",
+ "generated_at": "2026-12-20T09:19:49+00:00",
  "counts": {
   "boards": 177,
   "boards_ok": 169,
   "boards_failed": 8,
   "jobs": 1090,
-  "new_today": 13,
+  "new_today": 0,
   "dropped_experience": 1017,
   "broad_boards": 403,
-  "broad_boards_ok": 404,
+  "broad_boards_ok": 403,
   "jobs_curated": 981,
   "jobs_broad": 106,
   "jobs_hn": 3,
-  "broad_dropped_pay": 266
+  "broad_dropped_pay": 260
  },
  "broad_log": [
-  "HN: 7 salaried NYC/remote posts, 1 new boards",
-  "YC: 1 new boards (750 NYC/remote YC companies)"
+  "HN: 7 salaried NYC/remote posts, 0 new boards",
+  "YC: 0 new boards (750 NYC/remote YC companies)"
  ],
- "new_boards": [
-  "Gdi",
-  "Pivot Robotics"
- ],
+ "new_boards": [],
  "not_covered": [
   "Abnormal Security",
   "Arrowstreet",
@@ -190,13 +187,13 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 219,
+   "total": 218,
    "matched": 5,
    "dropped": {
     "title_role": 90,
     "title_junior": 4,
     "location": 10,
-    "title_senior": 100,
+    "title_senior": 99,
     "experience": 8,
     "title_offtrack": 2
    }
@@ -299,14 +296,14 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 2643,
+   "total": 2644,
    "matched": 139,
    "dropped": {
     "title_role": 1004,
     "title_junior": 54,
     "experience": 222,
     "title_offtrack": 270,
-    "title_senior": 940,
+    "title_senior": 941,
     "location": 14
    }
   },
@@ -333,11 +330,11 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 726,
+   "total": 727,
    "matched": 35,
    "dropped": {
     "title_role": 485,
-    "title_offtrack": 33,
+    "title_offtrack": 34,
     "experience": 31,
     "location": 8,
     "title_senior": 132,
@@ -428,10 +425,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 35,
+   "total": 34,
    "matched": 0,
    "dropped": {
-    "title_role": 25,
+    "title_role": 24,
     "title_senior": 10
    }
   },
@@ -568,13 +565,13 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 107,
+   "total": 109,
    "matched": 12,
    "dropped": {
     "experience": 12,
-    "title_senior": 24,
+    "title_senior": 25,
     "title_role": 50,
-    "title_offtrack": 6,
+    "title_offtrack": 7,
     "title_nonus_title": 1,
     "location": 2
    }
@@ -652,10 +649,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 561,
+   "total": 560,
    "matched": 20,
    "dropped": {
-    "title_role": 298,
+    "title_role": 297,
     "experience": 17,
     "title_offtrack": 33,
     "title_senior": 171,
@@ -849,10 +846,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 389,
+   "total": 388,
    "matched": 15,
    "dropped": {
-    "title_role": 306,
+    "title_role": 305,
     "experience": 9,
     "title_offtrack": 18,
     "title_junior": 5,
@@ -897,10 +894,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 324,
+   "total": 323,
    "matched": 1,
    "dropped": {
-    "title_role": 174,
+    "title_role": 173,
     "location": 20,
     "title_senior": 129
    }
@@ -1062,13 +1059,13 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 34,
+   "total": 38,
    "matched": 0,
    "dropped": {
-    "title_role": 25,
+    "title_role": 26,
     "location": 2,
     "experience": 2,
-    "title_senior": 5
+    "title_senior": 8
    }
   },
   {
@@ -1108,11 +1105,11 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 111,
+   "total": 104,
    "matched": 0,
    "dropped": {
-    "title_senior": 51,
-    "title_role": 59,
+    "title_senior": 45,
+    "title_role": 58,
     "title_offtrack": 1
    }
   },
@@ -1479,10 +1476,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 61,
+   "total": 60,
    "matched": 2,
    "dropped": {
-    "title_role": 43,
+    "title_role": 42,
     "title_senior": 16
    }
   },
@@ -1493,7 +1490,7 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 24,
+   "total": 459,
    "matched": 1,
    "dropped": {
     "experience": 3
@@ -1647,10 +1644,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 173,
+   "total": 172,
    "matched": 7,
    "dropped": {
-    "title_role": 142,
+    "title_role": 141,
     "experience": 7,
     "title_offtrack": 7,
     "title_junior": 6,
@@ -1697,10 +1694,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 908,
+   "total": 904,
    "matched": 124,
    "dropped": {
-    "title_role": 501,
+    "title_role": 497,
     "experience": 73,
     "title_senior": 60,
     "title_offtrack": 120,
@@ -2116,10 +2113,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 214,
+   "total": 215,
    "matched": 18,
    "dropped": {
-    "title_role": 128,
+    "title_role": 129,
     "title_offtrack": 6,
     "location": 5,
     "experience": 4,
@@ -2134,10 +2131,10 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 258,
+   "total": 257,
    "matched": 12,
    "dropped": {
-    "title_role": 85,
+    "title_role": 84,
     "title_junior": 7,
     "title_senior": 150,
     "title_nonus_title": 1,
@@ -2181,7 +2178,7 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 514,
+   "total": 513,
    "matched": 12,
    "dropped": {
     "experience": 17
@@ -2197,10 +2194,10 @@
    "total": 312,
    "matched": 0,
    "dropped": {
-    "title_role": 229,
+    "title_role": 230,
     "title_offtrack": 26,
     "location": 1,
-    "title_senior": 51,
+    "title_senior": 50,
     "title_junior": 2,
     "experience": 3
    }
@@ -2308,10 +2305,10 @@
    "discovered": false,
    "status": "ok",
    "error": "",
-   "total": 75,
+   "total": 74,
    "matched": 0,
    "dropped": {
-    "title_role": 39,
+    "title_role": 38,
     "title_offtrack": 9,
     "experience": 4,
     "title_senior": 22,
@@ -2823,12 +2820,12 @@
    "discovered": true,
    "status": "ok",
    "error": "",
-   "total": 345,
+   "total": 344,
    "matched": 0,
    "dropped": {
     "title_role": 166,
     "location": 6,
-    "title_offtrack": 9,
+    "title_offtrack": 8,
     "title_senior": 163,
     "experience": 1
    }
@@ -4916,12 +4913,12 @@
   {
    "company": "Anduril",
    "title": "Software Engineer, Robotics Tracking and Fusion",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Washington, District of Columbia, United States",
+    "Waltham, Massachusetts, United States",
     "Waltham, Massachusetts, United States"
    ],
    "remote": false,
@@ -4944,12 +4941,12 @@
   {
    "company": "Anduril",
    "title": "Software Engineer, Robotics Tracking and Fusion",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Waltham, Massachusetts, United States",
+    "Washington, District of Columbia, United States",
     "Waltham, Massachusetts, United States"
    ],
    "remote": false,
@@ -5805,7 +5802,7 @@
    "dept": "Applications Platform Engineering",
    "posted": "2026-02-23",
    "first_seen": "2026-12-08",
-   "pay": "$216k–$270k",
+   "pay": "$180k–$225k",
    "yoe_min": 2,
    "yoe_pref": null,
    "yoe_text": [
@@ -6436,19 +6433,19 @@
   {
    "company": "Anduril",
    "title": "Product Sourcing Engineer, Optics and Infrared Materials",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303650007?gh_jid=5303650007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317462007?gh_jid=5317462007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Waltham, Massachusetts, United States",
+    "Boulder, Colorado, United States",
     "Waltham, Massachusetts, United States"
    ],
    "remote": false,
    "dept": "OD Mission Systems Div Supply Chain : OD Imaging Supply Chain : Imaging - Supply Chain",
    "posted": "2026-12-04",
    "first_seen": "2026-12-05",
-   "pay": "$132k–$175k",
+   "pay": "$114k–$152k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -6463,19 +6460,19 @@
   {
    "company": "Anduril",
    "title": "Product Sourcing Engineer, Optics and Infrared Materials",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317462007?gh_jid=5317462007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303650007?gh_jid=5303650007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Boulder, Colorado, United States",
+    "Waltham, Massachusetts, United States",
     "Waltham, Massachusetts, United States"
    ],
    "remote": false,
    "dept": "OD Mission Systems Div Supply Chain : OD Imaging Supply Chain : Imaging - Supply Chain",
    "posted": "2026-12-04",
    "first_seen": "2026-12-05",
-   "pay": "$114k–$152k",
+   "pay": "$132k–$175k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -7359,6 +7356,31 @@
   },
   {
    "company": "Netflix",
+   "title": "Software Engineer 4 - Ads Signals Conversion API",
+   "url": "https://explore.jobs.netflix.net/careers/job/790314368280",
+   "ats": "eightfold",
+   "source": "curated",
+   "tier": "nyc",
+   "locations": [
+    "New York,New York,United States of America",
+    "Los Gatos,California,United States of America"
+   ],
+   "remote": false,
+   "dept": "Engineering",
+   "posted": "2026-02-20",
+   "first_seen": "2026-12-01",
+   "pay": "$250k–$413k",
+   "yoe_min": null,
+   "yoe_pref": null,
+   "yoe_text": [],
+   "level_text": [],
+   "role_hits": [
+    "api"
+   ],
+   "lang_hits": []
+  },
+  {
+   "company": "Netflix",
    "title": "Software Engineer 5 - Creative Studio",
    "url": "https://explore.jobs.netflix.net/careers/job/790319816797",
    "ats": "eightfold",
@@ -7384,31 +7406,6 @@
     "java",
     "python"
    ]
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Engineer 4 - Ads Signals Conversion API",
-   "url": "https://explore.jobs.netflix.net/careers/job/790314368280",
-   "ats": "eightfold",
-   "source": "curated",
-   "tier": "nyc",
-   "locations": [
-    "New York,New York,United States of America",
-    "Los Gatos,California,United States of America"
-   ],
-   "remote": false,
-   "dept": "Engineering",
-   "posted": "2026-02-20",
-   "first_seen": "2026-12-01",
-   "pay": "$250k–$413k",
-   "yoe_min": null,
-   "yoe_pref": null,
-   "yoe_text": [],
-   "level_text": [],
-   "role_hits": [
-    "api"
-   ],
-   "lang_hits": []
   },
   {
    "company": "Netflix",
@@ -8161,19 +8158,19 @@
   {
    "company": "Anduril",
    "title": "Systems Engineer, Space Imaging",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309779007?gh_jid=5309779007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Waltham, Massachusetts, United States",
+    "Boulder, Colorado, United States",
     "Waltham, Massachusetts, United States"
    ],
    "remote": false,
    "dept": "Mission Systems : Imaging Engineering : Imaging - System Engineering,Integration and Test",
    "posted": "2026-11-25",
    "first_seen": "2026-11-26",
-   "pay": "$146k–$194k",
+   "pay": "$126k–$167k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -8188,19 +8185,19 @@
   {
    "company": "Anduril",
    "title": "Systems Engineer, Space Imaging",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5309779007?gh_jid=5309779007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Boulder, Colorado, United States",
+    "Waltham, Massachusetts, United States",
     "Waltham, Massachusetts, United States"
    ],
    "remote": false,
    "dept": "Mission Systems : Imaging Engineering : Imaging - System Engineering,Integration and Test",
    "posted": "2026-11-25",
    "first_seen": "2026-11-26",
-   "pay": "$126k–$167k",
+   "pay": "$146k–$194k",
    "yoe_min": null,
    "yoe_pref": null,
    "yoe_text": [],
@@ -11679,12 +11676,12 @@
   {
    "company": "Anduril",
    "title": "Mission Operations Engineer, USMC (Active Clearance)",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5285383007?gh_jid=5285383007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5285388007?gh_jid=5285388007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Costa Mesa, California, United States",
+    "Washington, District of Columbia, United States",
     "Costa Mesa, California, United States",
     "Washington, District of Columbia, United States"
    ],
@@ -11705,12 +11702,12 @@
   {
    "company": "Anduril",
    "title": "Mission Operations Engineer, USMC (Active Clearance)",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5285388007?gh_jid=5285388007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5285383007?gh_jid=5285383007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Washington, District of Columbia, United States",
+    "Costa Mesa, California, United States",
     "Costa Mesa, California, United States",
     "Washington, District of Columbia, United States"
    ],
@@ -17020,7 +17017,7 @@
    "dept": "Engineering / Core Engineering",
    "posted": "2026-12-05",
    "first_seen": "2026-10-16",
-   "pay": "$220K - $425K",
+   "pay": "$220K - $525K",
    "yoe_min": 1,
    "yoe_pref": null,
    "yoe_text": [
@@ -31513,17 +31510,17 @@
   {
    "company": "Anduril",
    "title": "Product Security Engineer, Programs",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5041620007?gh_jid=5041620007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183808007?gh_jid=5183808007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Costa Mesa, California, United States",
+    "Quincy, Massachusetts, United States",
     "Costa Mesa, California, United States"
    ],
    "remote": false,
    "dept": "Corporate Technology : Product Security : Product Security",
-   "posted": "2026-02-04",
+   "posted": "2026-07-09",
    "first_seen": "2026-10-09",
    "pay": "$184k–$240k",
    "yoe_min": null,
@@ -31569,17 +31566,17 @@
   {
    "company": "Anduril",
    "title": "Product Security Engineer, Programs",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183808007?gh_jid=5183808007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5041620007?gh_jid=5041620007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Quincy, Massachusetts, United States",
+    "Costa Mesa, California, United States",
     "Costa Mesa, California, United States"
    ],
    "remote": false,
    "dept": "Corporate Technology : Product Security : Product Security",
-   "posted": "2026-07-09",
+   "posted": "2026-02-04",
    "first_seen": "2026-10-09",
    "pay": "$184k–$240k",
    "yoe_min": null,
@@ -32658,12 +32655,12 @@
   {
    "company": "Anduril",
    "title": "Thermal Engineer, Thermal Protection Systems (TPS)",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5243041007?gh_jid=5243041007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5243042007?gh_jid=5243042007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Costa Mesa, California, United States",
+    "Seattle, Washington, United States",
     "Costa Mesa, California, United States"
    ],
    "remote": false,
@@ -32688,12 +32685,12 @@
   {
    "company": "Anduril",
    "title": "Thermal Engineer, Thermal Protection Systems (TPS)",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5243042007?gh_jid=5243042007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5243041007?gh_jid=5243041007",
    "ats": "greenhouse",
    "source": "curated",
    "tier": "us_other",
    "locations": [
-    "Seattle, Washington, United States",
+    "Costa Mesa, California, United States",
     "Costa Mesa, California, United States"
    ],
    "remote": false,
@@ -32943,6 +32940,13 @@
   },
   {
    "company": "Netflix",
+   "title": "Software Engineer 4 - Data Foundations",
+   "req_min": 4,
+   "pref_max": null,
+   "url": "https://explore.jobs.netflix.net/careers/job/790320199894"
+  },
+  {
+   "company": "Netflix",
    "title": "Software Engineer 5 – Agent Platform, AI Platform",
    "req_min": 8,
    "pref_max": null,
@@ -32961,13 +32965,6 @@
    "req_min": 5,
    "pref_max": null,
    "url": "https://explore.jobs.netflix.net/careers/job/790318708699"
-  },
-  {
-   "company": "Netflix",
-   "title": "Software Engineer 4 - Data Foundations",
-   "req_min": 4,
-   "pref_max": null,
-   "url": "https://explore.jobs.netflix.net/careers/job/790320199894"
   },
   {
    "company": "Netflix",
